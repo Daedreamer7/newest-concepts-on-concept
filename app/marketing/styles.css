@@ -1,0 +1,212 @@
+:root {
+    --red: #f22f46;
+    --gold: #d4af37;
+    --cream: #f7f3e3;
+    --dark: #1a1a1a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: var(--cream);
+    overflow-x: hidden;
+}
+
+.headline-font {
+    font-family: 'Open Sans', sans-serif;
+}
+
+.glassmorphism {
+    background: rgba(255, 255, 255, 0.25);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.glassmorphism-dark {
+    background: rgba(26, 26, 26, 0.25);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.neumorphic {
+    box-shadow: 8px 8px 16px rgba(0, 0, 0, 0.1), -8px -8px 16px rgba(255, 255, 255, 0.8);
+}
+
+.neumorphic-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: 12px 12px 20px rgba(0, 0, 0, 0.15), -12px -12px 20px rgba(255, 255, 255, 0.9);
+}
+
+.kinetic-text {
+    animation: kineticSpacing 3s ease-in-out infinite;
+}
+
+@keyframes kineticSpacing {
+    0%, 100% { letter-spacing: 0.05em; }
+    50% { letter-spacing: 0.1em; }
+}
+
+.ripple {
+    position: relative;
+    overflow: hidden;
+}
+
+.ripple::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.ripple:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.parallax {
+    transition: transform 0.5s ease-out;
+}
+
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    grid-auto-flow: dense;
+}
+
+.bento-item {
+    border-radius: 1.5rem;
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+.bento-item:hover {
+    transform: scale(1.02);
+    box-shadow: 0 20px 40px rgba(242, 47, 70, 0.2);
+}
+
+.masonry-grid {
+    column-count: 3;
+    column-gap: 1.5rem;
+}
+
+.masonry-item {
+    break-inside: avoid;
+    margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .masonry-grid {
+        column-count: 1;
+    }
+}
+
+.timeline-line {
+    background: linear-gradient(180deg, var(--gold) 0%, var(--red) 100%);
+    width: 3px;
+    height: 100%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.timeline-dot {
+    width: 20px;
+    height: 20px;
+    background: var(--red);
+    border: 3px solid var(--gold);
+    border-radius: 50%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.scroll-horizontal {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+}
+
+.scroll-item {
+    scroll-snap-align: start;
+    flex: 0 0 auto;
+}
+
+.btn-lift {
+    transition: all 0.3s ease;
+}
+
+.btn-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(242, 47, 70, 0.3);
+}
+
+.gold-glow:hover {
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
+}
+
+.red-glow:hover {
+    box-shadow: 0 0 20px rgba(242, 47, 70, 0.5);
+}
+
+/* Color utility classes */
+.text-red { color: var(--red); }
+.text-gold { color: var(--gold); }
+.text-cream { color: var(--cream); }
+.text-dark { color: var(--dark); }
+
+.bg-red { background-color: var(--red); }
+.bg-gold { background-color: var(--gold); }
+.bg-cream { background-color: var(--cream); }
+.bg-dark { background-color: var(--dark); }
+
+.border-red { border-color: var(--red); }
+.border-gold { border-color: var(--gold); }
+.border-cream { border-color: var(--cream); }
+.border-dark { border-color: var(--dark); }
+
+/* Responsive typography */
+@media (max-width: 640px) {
+    .text-responsive-hero {
+        font-size: 2.5rem;
+        line-height: 1.1;
+    }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+    .text-responsive-hero {
+        font-size: 4rem;
+        line-height: 1.1;
+    }
+}
+
+@media (min-width: 1025px) {
+    .text-responsive-hero {
+        font-size: 6rem;
+        line-height: 1.1;
+    }
+}

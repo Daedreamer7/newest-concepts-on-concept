@@ -1,26 +1,241 @@
 @import "tailwindcss";
+@plugin "daisyui" {
+  themes: all;
+}
+
+@plugin "daisyui/theme" {
+  name: "concepts";
+  default: true;
+  prefersdark: false;
+  color-scheme: light;
+
+  --color-base-100: #f7f3e3;
+  --color-base-200: #f0ead4;
+  --color-base-300: #e8e0c6;
+  --color-base-content: #1a1a1a;
+
+  --color-primary: #f22f46;
+  --color-primary-content: #ffffff;
+  --color-secondary: #d4af37;
+  --color-secondary-content: #1a1a1a;
+  --color-accent: #ff6b81;
+  --color-accent-content: #ffffff;
+  --color-neutral: #1a1a1a;
+  --color-neutral-content: #f7f3e3;
+  --color-info: #2563eb;
+  --color-success: #16a34a;
+  --color-warning: #d97706;
+  --color-error: #dc2626;
+
+  --radius-selector: 1rem;
+  --radius-field: 0.75rem;
+  --radius-box: 1.5rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 1;
+  --noise: 0;
+}
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --red: #f22f46;
+  --gold: #d4af37;
+  --cream: #f7f3e3;
+  --dark: #1a1a1a;
+  --background: #f7f3e3;
+  --foreground: #1a1a1a;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-sans: var(--font-open-sans);
+  --font-mono: var(--font-roboto);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+  font-family: 'Roboto', var(--font-roboto), sans-serif;
+  overflow-x: hidden;
+}
+
+.headline-font {
+  font-family: 'Open Sans', var(--font-open-sans), sans-serif;
+}
+
+/* Glassmorphism */
+.glass {
+  background: rgba(255, 255, 255, 0.88);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(242, 47, 70, 0.10);
+}
+
+.glass-dark {
+  background: rgba(26, 26, 26, 0.85);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Neumorphic */
+.neumorphic {
+  box-shadow: 8px 8px 16px rgba(0, 0, 0, 0.08),
+    -8px -8px 16px rgba(255, 255, 255, 0.7);
+}
+
+.neumorphic-hover {
+  transition: all 0.3s ease;
+}
+
+.neumorphic-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 12px 12px 24px rgba(0, 0, 0, 0.12),
+    -12px -12px 24px rgba(255, 255, 255, 0.85);
+}
+
+/* Button effects */
+.btn-lift {
+  transition: all 0.3s ease;
+}
+
+.btn-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(242, 47, 70, 0.3);
+}
+
+.gold-glow:hover {
+  box-shadow: 0 0 24px rgba(212, 175, 55, 0.45);
+}
+
+.red-glow:hover {
+  box-shadow: 0 0 24px rgba(242, 47, 70, 0.45);
+}
+
+.ripple {
+  position: relative;
+  overflow: hidden;
+}
+
+.ripple::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.4);
+  transform: translate(-50%, -50%);
+  transition: width 0.55s, height 0.55s;
+}
+
+.ripple:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+/* Kinetic text */
+.kinetic-text {
+  animation: kineticSpacing 3s ease-in-out infinite;
+}
+
+@keyframes kineticSpacing {
+  0%, 100% { letter-spacing: 0.02em; }
+  50% { letter-spacing: 0.07em; }
+}
+
+/* Horizontal scroll */
+.scroll-horizontal {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 1.25rem;
+  padding-bottom: 0.75rem;
+}
+
+.scroll-horizontal::-webkit-scrollbar {
+  height: 6px;
+}
+
+.scroll-horizontal::-webkit-scrollbar-track {
+  background: rgba(242, 47, 70, 0.08);
+  border-radius: 999px;
+}
+
+.scroll-horizontal::-webkit-scrollbar-thumb {
+  background: var(--red);
+  border-radius: 999px;
+}
+
+.scroll-item {
+  scroll-snap-align: start;
+  flex: 0 0 auto;
+}
+
+/* Masonry */
+.masonry-grid {
+  column-count: 3;
+  column-gap: 1.25rem;
+}
+
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 1.25rem;
+}
+
+@media (max-width: 768px) {
+  .masonry-grid {
+    column-count: 1;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .masonry-grid {
+    column-count: 2;
+  }
+}
+
+/* Bento grid */
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  grid-auto-flow: dense;
+}
+
+/* Red card variant */
+.card-red {
+  background: #f22f46;
+  color: #fff;
+  border-radius: 1.5rem;
+  padding: 2rem;
+}
+
+.card-white {
+  background: #fff;
+  border: 1px solid rgba(242, 47, 70, 0.12);
+  border-radius: 1.5rem;
+  padding: 2rem;
+  color: #1a1a1a;
+}
+
+/* Component classes */
+@layer components {
+  .site-header {
+    @apply fixed top-0 left-0 right-0 z-50;
+    background: rgba(242, 47, 70, 0.95);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+  }
+
+  .site-footer {
+    @apply border-t border-red-300/40 bg-primary text-primary-content;
+  }
+
+  .surface-card {
+    @apply rounded-3xl border border-white/20 backdrop-blur;
+    background: rgba(255, 255, 255, 0.88);
+  }
 }

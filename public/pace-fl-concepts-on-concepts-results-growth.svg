@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#f7f3e3"/>
+  <!-- Background accents -->
+  <circle cx="650" cy="500" r="250" fill="#f22f46" opacity="0.05"/>
+  <circle cx="150" cy="100" r="200" fill="#d4af37" opacity="0.06"/>
+  <!-- Grid lines -->
+  <g stroke="#1a1a1a" stroke-opacity="0.06" stroke-width="1">
+    <line x1="100" y1="480" x2="700" y2="480"/>
+    <line x1="100" y1="400" x2="700" y2="400"/>
+    <line x1="100" y1="320" x2="700" y2="320"/>
+    <line x1="100" y1="240" x2="700" y2="240"/>
+    <line x1="100" y1="160" x2="700" y2="160"/>
+  </g>
+  <!-- Growth curve -->
+  <path d="M100 450 Q200 440 250 410 Q320 370 380 300 Q440 230 500 180 Q560 140 620 100 Q660 78 700 60" stroke="#f22f46" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- Filled area under curve -->
+  <path d="M100 450 Q200 440 250 410 Q320 370 380 300 Q440 230 500 180 Q560 140 620 100 Q660 78 700 60 L700 480 L100 480 Z" fill="url(#redGrad)" opacity="0.12"/>
+  <defs>
+    <linearGradient id="redGrad" x1="400" y1="60" x2="400" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f22f46"/>
+      <stop offset="1" stop-color="#f22f46" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Data points on curve -->
+  <circle cx="250" cy="410" r="10" fill="white" stroke="#f22f46" stroke-width="3"/>
+  <circle cx="380" cy="300" r="10" fill="white" stroke="#f22f46" stroke-width="3"/>
+  <circle cx="500" cy="180" r="12" fill="white" stroke="#f22f46" stroke-width="3"/>
+  <circle cx="620" cy="100" r="10" fill="white" stroke="#d4af37" stroke-width="3"/>
+  <circle cx="700" cy="60" r="14" fill="#f22f46" stroke="white" stroke-width="3"/>
+  <!-- Metric callout cards -->
+  <g transform="translate(80,50)">
+    <rect x="0" y="0" width="140" height="70" rx="16" fill="#f22f46"/>
+    <text x="70" y="32" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="24" fill="white">$8k/mo</text>
+    <text x="70" y="52" text-anchor="middle" font-family="sans-serif" font-weight="600" font-size="11" fill="white" opacity="0.8">cleaning revenue</text>
+  </g>
+  <g transform="translate(330,70)">
+    <rect x="0" y="0" width="130" height="70" rx="16" fill="#d4af37"/>
+    <text x="65" y="32" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="24" fill="white">+250%</text>
+    <text x="65" y="52" text-anchor="middle" font-family="sans-serif" font-weight="600" font-size="11" fill="white" opacity="0.8">web conversions</text>
+  </g>
+  <g transform="translate(580,20)">
+    <rect x="0" y="0" width="130" height="70" rx="16" fill="#1a1a1a"/>
+    <text x="65" y="32" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="24" fill="#f22f46">20 hrs</text>
+    <text x="65" y="52" text-anchor="middle" font-family="sans-serif" font-weight="600" font-size="11" fill="white" opacity="0.7">saved per week</text>
+  </g>
+  <!-- Timeline markers at bottom -->
+  <g font-family="sans-serif" font-weight="700" font-size="12" fill="#1a1a1a" opacity="0.4">
+    <text x="100" y="505" text-anchor="middle">WEEK 1</text>
+    <text x="250" y="505" text-anchor="middle">WEEK 2</text>
+    <text x="400" y="505" text-anchor="middle">WEEK 4</text>
+    <text x="550" y="505" text-anchor="middle">MONTH 2</text>
+    <text x="700" y="505" text-anchor="middle">MONTH 3</text>
+  </g>
+  <!-- Upward arrow at peak -->
+  <g transform="translate(700,40)">
+    <polygon points="0,0 -10,18 10,18" fill="#f22f46"/>
+  </g>
+  <!-- Bottom label -->
+  <rect x="220" y="535" width="360" height="44" rx="22" fill="#f22f46"/>
+  <text x="400" y="563" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="15" fill="white">REAL RESULTS. REAL MOMENTUM.</text>
+</svg>

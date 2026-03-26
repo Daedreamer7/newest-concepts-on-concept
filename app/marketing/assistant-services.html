@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistant & Execution Services - Concepts On Concepts</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-cream">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 w-full z-50 glassmorphism px-6 py-4">
+        <nav class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold text-red headline-font">CONCEPTS</div>
+            <div class="hidden md:flex space-x-8">
+                <a href="index-clean.html" class="hover:text-red-500 transition">Home</a>
+                <a href="services.html" class="hover:text-red-500 transition">Services</a>
+                <a href="#process" class="hover:text-red-500 transition">Process</a>
+                <a href="#results" class="hover:text-red-500 transition">Results</a>
+                <a href="#about" class="hover:text-red-500 transition">About</a>
+            </div>
+            <button class="btn-lift px-6 py-2 rounded-full text-white ripple bg-red">Book Call</button>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="pt-20 px-6">
+        <div class="max-w-7xl mx-auto py-4">
+            <div class="flex items-center space-x-2 text-sm">
+                <a href="index-clean.html" class="hover:text-red-500 transition">Home</a>
+                <span>→</span>
+                <a href="services.html" class="hover:text-red-500 transition">Services</a>
+                <span>→</span>
+                <span class="text-red font-semibold">Assistant Services</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="py-16 relative overflow-hidden">
+        <!-- Hero Background with Red Overlay -->
+        <div class="absolute inset-0">
+            <div class="absolute inset-0 bg-gradient-to-r from-red to-red opacity-20"></div>
+            <div class="absolute inset-0 flex items-center justify-center">
+                <div class="grid grid-cols-3 gap-4 opacity-30">
+                    <div class="text-8xl">💻</div>
+                    <div class="text-8xl">🧹</div>
+                    <div class="text-8xl">📝</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-7xl font-black mb-6 headline-font text-red">
+                Instant Execution.<br>
+                <span class="text-4xl md:text-6xl text-red">Flat-Rate or Retainer.</span>
+            </h1>
+            
+            <p class="text-xl md:text-2xl mb-12 max-w-4xl mx-auto text-gold">
+                We roll up our sleeves so you can focus on growth. Hire us by the day, hour, or month.
+            </p>
+            
+            <!-- Trust Badge -->
+            <div class="inline-block glassmorphism px-6 py-3 rounded-full mb-8">
+                <span class="text-red font-semibold">⚡ Same-day availability • Local Pace FL • No ghosting guaranteed</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Breakdown Bento Grid -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl md:text-6xl font-black mb-12 text-center text-red headline-font">
+                Choose Your Execution Power
+            </h2>
+            
+            <div class="bento-grid">
+                <!-- Hire Me For The Day - Largest Card -->
+                <div class="bento-item glassmorphism neumorphic-hover p-8 fade-in border-2 border-red md:col-span-2" style="animation-delay: 0.1s;">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="text-6xl">⚡</div>
+                        <span class="px-4 py-2 rounded-full text-sm font-semibold bg-red text-white animate-pulse">MOST POPULAR</span>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-4 text-red">Hire Me For The Day</h3>
+                    <p class="text-xl mb-6 text-gray-700">Flat daily rate for one full focused day on whatever you need done yesterday.</p>
+                    
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <h4 class="font-bold mb-3 text-gold">What We Can Do:</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-center space-x-2">
+                                    <span class="w-2 h-2 bg-gold rounded-full"></span>
+                                    <span>Admin catch-up & organization</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="w-2 h-2 bg-gold rounded-full"></span>
+                                    <span>Client outreach & follow-ups</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="w-2 h-2 bg-gold rounded-full"></span>
+                                    <span>Research & market analysis</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="w-2 h-2 bg-gold rounded-full"></span>
+                                    <span>Content batching & creation</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="w-2 h-2 bg-gold rounded-full"></span>
+                                    <span>Light office cleaning & organization</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-bold mb-3 text-gold">Perfect For:</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-center space-x-2">
+                                    <span class="w-2 h-2 bg-gold rounded-full"></span>
+                                    <span>Emergency deadline crunch</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="w-2 h-2 bg-gold rounded-full"></span>
+                                    <span>Catching up on backlog</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="w-2 h-2 bg-gold rounded-full"></span>
+                                    <span>Project kickstart</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="w-2 h-2 bg-gold rounded-full"></span>
+                                    <span>Testing our process</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="w-2 h-2 bg-gold rounded-full"></span>
+                                    <span>Quick momentum boost</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="glassmorphism p-4 rounded-2xl mb-6">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <div class="text-2xl font-bold text-red">Flat Rate</div>
+                                <div class="text-gray-600">One full day of focused execution</div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-lg font-semibold text-gold">Delivered same-week</div>
+                                <div class="text-sm text-gray-600">when possible</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-lift w-full px-6 py-4 rounded-full text-white font-semibold ripple bg-red text-lg">
+                        Book Your Day Now
+                    </button>
+                </div>
+                
+                <!-- Virtual Assistant -->
+                <div class="bento-item glassmorphism neumorphic-hover p-8 fade-in" style="animation-delay: 0.2s;">
+                    <div class="text-4xl mb-4">💻</div>
+                    <h3 class="text-xl font-bold mb-3 text-gold">Virtual / Administrative Assistant</h3>
+                    <p class="mb-4 text-gray-700">Ongoing support to keep your business running smoothly while you focus on growth.</p>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-bold mb-2 text-red">Services Include:</h4>
+                        <ul class="space-y-1 text-sm text-gray-700">
+                            <li>• Email & calendar management</li>
+                            <li>• Client follow-ups & scheduling</li>
+                            <li>• Data entry & document prep</li>
+                            <li>• Research & reporting</li>
+                            <li>• Basic social media management</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="glassmorphism p-3 rounded-xl mb-4">
+                        <div class="text-lg font-semibold text-red">Monthly Retainers Available</div>
+                        <div class="text-sm text-gray-600">10, 20, or 40 hours/month</div>
+                    </div>
+                    
+                    <button class="btn-lift w-full px-6 py-3 rounded-full font-semibold gold-glow text-gold border-2 border-gold">
+                        Explore VA Retainers
+                    </button>
+                </div>
+                
+                <!-- Office Cleaning -->
+                <div class="bento-item glassmorphism neumorphic-hover p-8 fade-in" style="animation-delay: 0.3s;">
+                    <div class="text-4xl mb-4">🧹</div>
+                    <h3 class="text-xl font-bold mb-3 text-gold">Office & Commercial Cleaning</h3>
+                    <p class="mb-4 text-gray-700">Professional cleaning services for workspaces that need to impress clients and boost productivity.</p>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-bold mb-2 text-red">Services Include:</h4>
+                        <ul class="space-y-1 text-sm text-gray-700">
+                            <li>• Deep cleans & maintenance</li>
+                            <li>• Post-construction cleanup</li>
+                            <li>• Move-in/move-out services</li>
+                            <li>• Recurring office cleaning</li>
+                            <li>• Before/after photos included</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="glassmorphism p-3 rounded-xl mb-4">
+                        <div class="text-lg font-semibold text-red">Serving Pace, FL & Nearby</div>
+                        <div class="text-sm text-gray-600">Commercial & residential offices</div>
+                    </div>
+                    
+                    <button class="btn-lift w-full px-6 py-3 rounded-full font-semibold gold-glow text-gold border-2 border-gold">
+                        Get Cleaning Quote
+                    </button>
+                </div>
+                
+                <!-- Content Services -->
+                <div class="bento-item glassmorphism neumorphic-hover p-8 fade-in" style="animation-delay: 0.4s;">
+                    <div class="text-4xl mb-4">📝</div>
+                    <h3 class="text-xl font-bold mb-3 text-gold">Content Services</h3>
+                    <p class="mb-4 text-gray-700">Content creation that keeps your marketing consistent without eating your time.</p>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-bold mb-2 text-red">Services Include:</h4>
+                        <ul class="space-y-1 text-sm text-gray-700">
+                            <li>• Short-form video editing (Reels/TikTok)</li>
+                            <li>• Caption writing & content calendars</li>
+                            <li>• Basic graphics for social media</li>
+                            <li>• Flyer & marketing material design</li>
+                            <li>• Blog post writing & editing</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="glassmorphism p-3 rounded-xl mb-4">
+                        <div class="text-lg font-semibold text-red">Content Packages Available</div>
+                        <div class="text-sm text-gray-600">Weekly or monthly delivery</div>
+                    </div>
+                    
+                    <button class="btn-lift w-full px-6 py-3 rounded-full font-semibold gold-glow text-gold border-2 border-gold">
+                        Explore Content Packages
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl md:text-6xl font-black mb-12 text-center text-red headline-font">
+                Why Choose Us Here
+            </h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="glassmorphism p-6 rounded-2xl text-center neumorphic-hover fade-in" style="animation-delay: 0.1s;">
+                    <div class="text-4xl mb-4">⚡</div>
+                    <h3 class="text-xl font-bold mb-3 text-gold">Fast Turnaround</h3>
+                    <p class="text-gray-700">Same-week delivery for day-rate projects. Quick response times for all services.</p>
+                </div>
+                
+                <div class="glassmorphism p-6 rounded-2xl text-center neumorphic-hover fade-in" style="animation-delay: 0.2s;">
+                    <div class="text-4xl mb-4">📍</div>
+                    <h3 class="text-xl font-bold mb-3 text-gold">Local Pace Roots</h3>
+                    <p class="text-gray-700">Based in Pace, FL. We understand the local market and community needs.</p>
+                </div>
+                
+                <div class="glassmorphism p-6 rounded-2xl text-center neumorphic-hover fade-in" style="animation-delay: 0.3s;">
+                    <div class="text-4xl mb-4">🔗</div>
+                    <h3 class="text-xl font-bold mb-3 text-gold">Ties to Bigger Builds</h3>
+                    <p class="text-gray-700">Start with day-rates, scale into full business builds with the same team.</p>
+                </div>
+                
+                <div class="glassmorphism p-6 rounded-2xl text-center neumorphic-hover fade-in" style="animation-delay: 0.4s;">
+                    <div class="text-4xl mb-4">🎯</div>
+                    <h3 class="text-xl font-bold mb-3 text-gold">No Ghosting</h3>
+                    <p class="text-gray-700">We deliver and follow up. Real support when you need it, every time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Slider -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl md:text-6xl font-black mb-12 text-center text-red headline-font">
+                Real Impact, Real Fast
+            </h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glassmorphism p-6 rounded-2xl fade-in">
+                    <div class="text-3xl font-bold mb-3 text-gold">"Saved 20+ hours"</div>
+                    <p class="text-gray-700 mb-4">"Hired for a day to catch up on admin. Got more done than in the previous month. The organization systems alone were worth it."</p>
+                    <p class="text-sm font-semibold text-red">- Alex R., Startup Founder</p>
+                </div>
+                
+                <div class="glassmorphism p-6 rounded-2xl fade-in">
+                    <div class="text-3xl font-bold mb-3 text-gold">"Office transformed"</div>
+                    <p class="text-gray-700 mb-4">"Deep clean before client meeting. They commented on how professional everything looked. Before/after photos were incredible."</p>
+                    <p class="text-sm font-semibold text-red">- Maria S., Law Firm</p>
+                </div>
+                
+                <div class="glassmorphism p-6 rounded-2xl fade-in">
+                    <div class="text-3xl font-bold mb-3 text-gold">"Content finally consistent"</div>
+                    <p class="text-gray-700 mb-4">"Monthly content package changed everything. My social media looks professional and I'm getting actual leads."</p>
+                    <p class="text-sm font-semibold text-red">- Jen L., Coach</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Overview -->
+    <section class="py-16">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="glassmorphism p-8 rounded-3xl fade-in">
+                <h2 class="text-3xl font-black mb-6 text-center text-red headline-font">Simple, Transparent Pricing</h2>
+                
+                <div class="space-y-6">
+                    <div class="glassmorphism p-6 rounded-2xl border-2 border-red">
+                        <div class="flex justify-between items-center mb-3">
+                            <h3 class="text-xl font-bold text-red">Hire Me For The Day</h3>
+                            <span class="text-2xl font-bold text-gold">Flat Rate</span>
+                        </div>
+                        <p class="text-gray-700 mb-3">One full day (6-8 hours) of focused execution on whatever you need.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-red bg-opacity-10 rounded text-xs text-red">Perfect for emergencies</span>
+                            <span class="px-2 py-1 bg-red bg-opacity-10 rounded text-xs text-red">Same-week delivery</span>
+                            <span class="px-2 py-1 bg-red bg-opacity-10 rounded text-xs text-red">No hidden fees</span>
+                        </div>
+                    </div>
+                    
+                    <div class="glassmorphism p-6 rounded-2xl">
+                        <div class="flex justify-between items-center mb-3">
+                            <h3 class="text-xl font-bold text-gold">Virtual Assistant</h3>
+                            <span class="text-2xl font-bold text-gold">Monthly</span>
+                        </div>
+                        <p class="text-gray-700 mb-3">Ongoing support with 10, 20, or 40 hour monthly packages.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-gold bg-opacity-10 rounded text-xs text-gold">Consistent support</span>
+                            <span class="px-2 py-1 bg-gold bg-opacity-10 rounded text-xs text-gold">Flexible scheduling</span>
+                            <span class="px-2 py-1 bg-gold bg-opacity-10 rounded text-xs text-gold">Roll-over hours</span>
+                        </div>
+                    </div>
+                    
+                    <div class="glassmorphism p-6 rounded-2xl">
+                        <div class="flex justify-between items-center mb-3">
+                            <h3 class="text-xl font-bold text-gold">Content & Cleaning</h3>
+                            <span class="text-2xl font-bold text-gold">Custom Quote</span>
+                        </div>
+                        <p class="text-gray-700 mb-3">Content packages and cleaning services quoted based on scope.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-gold bg-opacity-10 rounded text-xs text-gold">Tailored to needs</span>
+                            <span class="px-2 py-1 bg-gold bg-opacity-10 rounded text-xs text-gold">Package discounts</span>
+                            <span class="px-2 py-1 bg-gold bg-opacity-10 rounded text-xs text-gold">Recurring rates</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl font-black mb-8 text-center text-red headline-font">Quick Questions</h2>
+            <div class="space-y-4">
+                <div class="glassmorphism p-6 rounded-2xl fade-in">
+                    <button class="w-full text-left flex justify-between items-center font-semibold text-red" onclick="this.parentElement.classList.toggle('expanded')">
+                        <span>How fast can I book a day rate?</span>
+                        <span class="text-2xl">+</span>
+                    </button>
+                    <div class="mt-4 text-gray-700 hidden">
+                        <p>Often same-day or next-day availability. We'll confirm within 2 hours of your request.</p>
+                    </div>
+                </div>
+                
+                <div class="glassmorphism p-6 rounded-2xl fade-in">
+                    <button class="w-full text-left flex justify-between items-center font-semibold text-red" onclick="this.parentElement.classList.toggle('expanded')">
+                        <span>What areas do you serve for cleaning?</span>
+                        <span class="text-2xl">+</span>
+                    </button>
+                    <div class="mt-4 text-gray-700 hidden">
+                        <p>Pace, FL and surrounding areas including Pensacola, Milton, and Gulf Breeze. Travel fees may apply for distant locations.</p>
+                    </div>
+                </div>
+                
+                <div class="glassmorphism p-6 rounded-2xl fade-in">
+                    <button class="w-full text-left flex justify-between items-center font-semibold text-red" onclick="this.parentElement.classList.toggle('expanded')">
+                        <span>Can I mix services in one day?</span>
+                        <span class="text-2xl">+</span>
+                    </button>
+                    <div class="mt-4 text-gray-700 hidden">
+                        <p>Absolutely! Many clients do half-day admin work and half-day content creation, or mix cleaning with organization. We're flexible.</p>
+                    </div>
+                </div>
+                
+                <div class="glassmorphism p-6 rounded-2xl fade-in">
+                    <button class="w-full text-left flex justify-between items-center font-semibold text-red" onclick="this.parentElement.classList.toggle('expanded')">
+                        <span>Do you offer emergency services?</span>
+                        <span class="text-2xl">+</span>
+                    </button>
+                    <div class="mt-4 text-gray-700 hidden">
+                        <p>Yes! We understand business emergencies. Same-day rush service available for critical deadlines and situations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="py-20" style="background: linear-gradient(135deg, var(--dark) 0%, var(--red) 100%);">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl md:text-6xl font-black mb-12 text-center text-white headline-font">
+                Ready to Get Things Done?
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="glassmorphism-dark p-8 rounded-2xl text-center neumorphic-hover fade-in">
+                    <h3 class="text-2xl font-bold mb-4 text-white">Book a Day Now</h3>
+                    <p class="mb-6 text-gray-300">Get instant momentum with flat-rate execution power for whatever you need done</p>
+                    <button class="btn-lift w-full px-6 py-3 rounded-full text-white font-semibold ripple bg-red">
+                        Book Your Day Rate
+                    </button>
+                </div>
+                
+                <div class="glassmorphism-dark p-8 rounded-2xl text-center neumorphic-hover fade-in">
+                    <h3 class="text-2xl font-bold mb-4 text-white">Explore Retainers</h3>
+                    <p class="mb-6 text-gray-300">Set up ongoing support with VA services, content packages, or regular cleaning</p>
+                    <button class="btn-lift w-full px-6 py-3 rounded-full text-white font-semibold gold-glow bg-gold">
+                        Explore Monthly Packages
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 bg-dark text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="text-2xl font-bold mb-4 md:mb-0 text-red headline-font">CONCEPTS ON CONCEPTS</div>
+                <div class="text-center md:text-right">
+                    <p class="mb-2">Serving Pace, FL & beyond</p>
+                    <p class="text-sm opacity-75">© 2026 Concepts On Concepts • No ghosting ever.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.glassmorphism button').forEach(button => {
+            button.addEventListener('click', function() {
+                const content = this.nextElementSibling;
+                const isExpanded = this.parentElement.classList.contains('expanded');
+                
+                // Close all other FAQs
+                document.querySelectorAll('.glassmorphism').forEach(item => {
+                    item.classList.remove('expanded');
+                    const content = item.querySelector('div');
+                    if (content && content !== this.nextElementSibling) {
+                        content.classList.add('hidden');
+                    }
+                });
+                
+                // Toggle current FAQ
+                if (!isExpanded) {
+                    this.parentElement.classList.add('expanded');
+                    content.classList.remove('hidden');
+                    this.querySelector('span:last-child').textContent = '−';
+                } else {
+                    this.parentElement.classList.remove('expanded');
+                    content.classList.add('hidden');
+                    this.querySelector('span:last-child').textContent = '+';
+                }
+            });
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
