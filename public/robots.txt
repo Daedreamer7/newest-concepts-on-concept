@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://conceptsonconcepts.net/sitemap.xml
+
+# Block admin areas
+Disallow: /api/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /login
+Disallow: /auth/
+
+# Allow search engines to crawl marketing pages
+Allow: /marketing/
+Allow: /services/
+Allow: /blog/

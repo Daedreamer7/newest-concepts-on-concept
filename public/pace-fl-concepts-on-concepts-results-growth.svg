@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
-  <rect width="800" height="600" fill="#f7f3e3"/>
+  <rect width="800" height="600" fill="#ffffff"/>
   <!-- Background accents -->
   <circle cx="650" cy="500" r="250" fill="#f22f46" opacity="0.05"/>
   <circle cx="150" cy="100" r="200" fill="#d4af37" opacity="0.06"/>

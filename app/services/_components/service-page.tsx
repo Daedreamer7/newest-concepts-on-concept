@@ -6,6 +6,7 @@ import {
   ServiceHero,
 } from './service-shell';
 import { localSeoImages } from './location-image-data';
+import { JsonLd, serviceSchema, breadcrumbSchema } from '@/lib/schema';
 
 type ServiceSection = {
   title: string;
@@ -20,6 +21,9 @@ type ServiceTemplateProps = {
   sections: ServiceSection[];
   related: Array<{ href: string; label: string }>;
   faqs: Array<{ q: string; a: string }>;
+  slug?: string;
+  serviceDescription?: string;
+  price?: string;
 };
 
 export function ServicePageTemplate({
@@ -30,12 +34,34 @@ export function ServicePageTemplate({
   sections,
   related,
   faqs,
+  slug,
+  serviceDescription,
+  price,
 }: ServiceTemplateProps) {
   const heroImage = localSeoImages[0];
   const galleryImages = localSeoImages.slice(1, 5);
 
   return (
     <>
+      {slug && (
+        <>
+          <JsonLd
+            data={serviceSchema({
+              name: current,
+              description: serviceDescription || subtitle,
+              slug,
+              price,
+            })}
+          />
+          <JsonLd
+            data={breadcrumbSchema([
+              { name: 'Home', href: '/' },
+              { name: 'Services', href: '/services' },
+              { name: current, href: `/services/${slug}` },
+            ])}
+          />
+        </>
+      )}
       <ServiceHero current={current} title={title} subtitle={subtitle} />
 
       <section className="mx-auto mt-10 w-full max-w-7xl px-6">

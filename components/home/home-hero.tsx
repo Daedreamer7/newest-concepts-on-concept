@@ -6,9 +6,9 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowRight, MapPin, Users, Zap } from 'lucide-react';
 
 const heroThumbs = [
-  '/pace-fl-concepts-on-concepts-brand-build-01.jpeg',
-  '/pace-fl-concepts-on-concepts-website-dashboard-01.jpg',
-  '/pace-fl-concepts-on-concepts-commercial-cleaning-01.jpg',
+  '/concepts-on-concepts-pace-fl-showcase-01.jpg',
+  '/concepts-on-concepts-pace-fl-showcase-02.jpg',
+  '/concepts-on-concepts-pace-fl-showcase-03.jpg',
 ];
 
 export function HomeHero() {
@@ -20,9 +20,10 @@ export function HomeHero() {
     <section className="relative flex min-h-svh items-center overflow-hidden">
       <motion.div style={{ opacity: heroOpacity, scale: heroScale }} className="absolute inset-0">
         <Image
-          src="/pace-fl-concepts-on-concepts-team-in-action-01.jpg"
+          src="/concepts-on-concepts-brand-hero-pace-fl.jpg"
           alt="Concepts On Concepts team in action in Pace Florida"
           fill
+          sizes="100vw"
           className="object-cover"
           priority
         />
@@ -62,15 +63,13 @@ export function HomeHero() {
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1 }} className="mt-10 flex flex-wrap items-center gap-3 text-sm">
           <span className="badge badge-outline border-white/50 bg-white/10 px-3 py-3 text-white"><MapPin className="mr-1 h-4 w-4" /> Pace, FL</span>
           <span className="badge badge-outline border-white/50 bg-white/10 px-3 py-3 text-white"><Users className="mr-1 h-4 w-4" /> Real Humans</span>
-          <span className="badge badge-outline border-white/50 bg-white/10 px-3 py-3 text-white"><Zap className="mr-1 h-4 w-4" /> 2026 Energy</span>
+          <span className="badge badge-outline border-white/50 bg-white/10 px-3 py-3 text-white"><Zap className="mr-1 h-4 w-4" /> Clear next steps</span>
         </motion.div>
 
         <div className="mt-10 grid max-w-3xl gap-4 sm:grid-cols-3">
           {heroThumbs.map((src, i) => (
-            <motion.div key={src} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.1 + i * 0.15 }} className="card overflow-hidden border border-white/30 bg-white/10 shadow-xl backdrop-blur">
-              <figure>
-                <Image src={src} alt="Concepts On Concepts project in Pace FL" width={320} height={220} className="h-24 w-full object-cover md:h-32" />
-              </figure>
+            <motion.div key={src} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.1 + i * 0.15 }} className="card relative overflow-hidden border border-white/30 bg-white/10 shadow-xl backdrop-blur h-24 md:h-32">
+              <Image src={src} alt="Concepts On Concepts project in Pace FL" width={320} height={220} className="h-full w-full object-cover" loading="eager" />
             </motion.div>
           ))}
         </div>

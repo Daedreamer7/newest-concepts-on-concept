@@ -1,71 +1,156 @@
+'use client';
+
 import Image from 'next/image';
 import Link from 'next/link';
+import { useState, useEffect } from 'react';
+import { Dialog, DialogPanel, DialogTitle } from '@headlessui/react';
+import { motion, useScroll, useTransform } from 'framer-motion';
+import { Phone, X, Menu, ChevronRight, ArrowRight } from 'lucide-react';
 
-const primaryLinks = [
+const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/services', label: 'Services' },
+  { href: '/pricing', label: 'Pricing' },
   { href: '/process', label: 'Process' },
-  { href: '/results', label: 'Results' },
+  { href: '/blog', label: 'Blog' },
   { href: '/about', label: 'About' },
+  { href: '/contact', label: 'Contact' },
 ];
 
-const secondaryLinks = [
+const mobileExtraLinks = [
+  { href: '/results', label: 'Results' },
   { href: '/portfolio', label: 'Portfolio' },
-  { href: '/local', label: 'Local' },
+  { href: '/testimonials', label: 'Testimonials' },
+  { href: '/team', label: 'Team' },
+  { href: '/local', label: 'Local (Pace, FL)' },
   { href: '/faq', label: 'FAQ' },
+  { href: '/careers', label: 'Careers' },
 ];
 
 export function GlobalHeader() {
+  const [open, setOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+  const { scrollY } = useScroll();
+  const headerBlur = useTransform(scrollY, [0, 50], [0, 8]);
+
+  useEffect(() => {
+    const onScroll = () => setIsScrolled(window.scrollY > 50);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+
   return (
-    <header className="site-header">
-      <div className="navbar mx-auto max-w-7xl px-4 md:px-6">
-        <div className="navbar-start">
-          <div className="dropdown lg:hidden">
-            <label tabIndex={0} className="btn btn-ghost btn-circle text-white">
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" className="h-6 w-6 stroke-current">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16" />
-              </svg>
-            </label>
-            <ul tabIndex={0} className="menu menu-sm dropdown-content mt-3 w-64 rounded-box bg-base-100 p-2 text-base-content shadow">
-              {[...primaryLinks, ...secondaryLinks].map((link) => (
-                <li key={link.href}>
-                  <Link href={link.href}>{link.label}</Link>
-                </li>
-              ))}
-            </ul>
+    <>
+      <motion.header
+        className={`fixed top-0 z-50 w-full transition-all duration-300 ${isScrolled ? 'shadow-sm' : ''}`}
+        style={{
+          backgroundColor: isScrolled ? 'hsl(0 0% 100% / 0.94)' : 'rgba(15, 14, 13, 0.25)',
+          backdropFilter: `blur(${headerBlur}px)` as unknown as string,
+        }}
+      >
+        <div className="container mx-auto flex h-16 items-center justify-between px-4">
+          <div className="flex items-center gap-3">
+            <button
+              onClick={() => setOpen(!open)}
+              className={`md:hidden flex h-10 w-10 items-center justify-center rounded-lg transition hover:bg-foreground/10 ${isScrolled ? 'text-foreground' : 'text-white'}`}
+              aria-label="Toggle menu"
+              aria-expanded={open}
+              aria-controls="mobile-navigation"
+            >
+              {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            </button>
+            <Link href="/" className="flex items-center space-x-3" onClick={() => setOpen(false)}>
+              <motion.div whileHover={{ scale: 1.05 }} transition={{ type: 'spring', stiffness: 400, damping: 10 }}>
+                <Image src="/logo.PNG" alt="Concepts On Concepts" width={40} height={40} className="h-10 w-auto object-contain" />
+              </motion.div>
+              <motion.span className={`text-lg font-bold hidden sm:inline-block tracking-tight ${isScrolled ? 'text-foreground' : 'text-white'}`} whileHover={{ scale: 1.02 }}>
+                Concepts on Concepts
+              </motion.span>
+            </Link>
           </div>
 
-          <Link href="/" className="ml-1 flex items-center gap-2 md:ml-0">
-            <Image src="/favicon.ico" alt="Concepts On Concepts" width={28} height={28} className="rounded" />
-            <span className="headline-font text-lg font-extrabold tracking-wide text-white md:text-xl">CONCEPTS</span>
-          </Link>
-        </div>
-
-        <div className="navbar-center hidden lg:flex">
-          <ul className="menu menu-horizontal gap-1 px-1">
-            {primaryLinks.map((link) => (
-              <li key={link.href}>
-                <Link href={link.href} className="text-white/90 hover:bg-white/10 hover:text-white">
+          <nav className="hidden md:flex items-center gap-6 text-sm">
+            {navLinks.map((link) => (
+              <motion.div key={link.href} whileHover={{ y: -2 }} transition={{ type: 'spring', stiffness: 400, damping: 10 }}>
+                <Link
+                  href={link.href}
+                  className={`${isScrolled ? 'text-foreground' : 'text-white'} hover:text-brand transition-colors font-medium`}
+                >
                   {link.label}
                 </Link>
-              </li>
+              </motion.div>
             ))}
-          </ul>
-        </div>
+          </nav>
 
-        <div className="navbar-end gap-2">
-          <div className="hidden md:flex items-center gap-1">
-            {secondaryLinks.map((link) => (
-              <Link key={link.href} href={link.href} className="btn btn-ghost btn-sm text-white/90 hover:bg-white/10 hover:text-white">
+          <div className="hidden md:flex items-center gap-3">
+            <Link
+              href="/book"
+              className="inline-flex items-center gap-2 rounded-full bg-brand px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-brand/25 transition hover:opacity-90"
+            >
+              Start a Project
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
+          </div>
+        </div>
+      </motion.header>
+
+      <Dialog open={open} onClose={setOpen} className="relative z-[60] md:hidden">
+        <div className="fixed inset-0 bg-black/60" aria-hidden="true" />
+        <DialogPanel id="mobile-navigation" className="fixed right-0 top-0 flex h-full w-[min(300px,100vw)] flex-col bg-background border-l border-border">
+          <div className="flex h-16 items-center justify-between border-b border-border px-5">
+            <DialogTitle className="text-sm font-bold text-foreground">Menu</DialogTitle>
+            <button onClick={() => setOpen(false)} className="text-foreground/60 hover:text-foreground" aria-label="Close menu">
+              <X className="h-5 w-5" />
+            </button>
+          </div>
+
+          <div className="flex-1 overflow-y-auto px-3 py-4">
+            <div className="mb-3 px-2 text-[10px] font-bold uppercase tracking-widest text-foreground/40">Navigate</div>
+            {navLinks.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                onClick={() => setOpen(false)}
+                className="flex items-center justify-between rounded-xl px-4 py-3 text-sm font-semibold text-foreground/80 transition hover:bg-foreground/5 hover:text-brand"
+              >
                 {link.label}
+                <ChevronRight className="h-4 w-4 text-foreground/30" />
+              </Link>
+            ))}
+
+            <div className="mb-3 mt-6 px-2 text-[10px] font-bold uppercase tracking-widest text-foreground/40">More</div>
+            {mobileExtraLinks.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                onClick={() => setOpen(false)}
+                className="flex items-center justify-between rounded-xl px-4 py-2.5 text-sm text-foreground/60 transition hover:bg-foreground/5 hover:text-brand"
+              >
+                {link.label}
+                <ChevronRight className="h-3.5 w-3.5 text-foreground/20" />
               </Link>
             ))}
           </div>
-          <Link href="/signup" className="btn btn-sm border-none bg-white font-bold text-[#f22f46] hover:bg-white/90">
-            Book Call
-          </Link>
-        </div>
-      </div>
-    </header>
+
+          <div className="border-t border-border p-4 space-y-3">
+            <a
+              href="tel:+1-850-604-4705"
+              className="flex items-center justify-center gap-2 rounded-xl border border-border px-4 py-3 text-sm font-semibold text-foreground transition hover:bg-foreground/5"
+            >
+              <Phone className="h-4 w-4" /> (850) 604-4705
+            </a>
+            <Link
+              href="/book"
+              onClick={() => setOpen(false)}
+              className="flex items-center justify-center gap-2 rounded-xl bg-brand px-4 py-3 text-sm font-bold text-white transition hover:opacity-90"
+            >
+              Start a Project
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+        </DialogPanel>
+      </Dialog>
+    </>
   );
 }

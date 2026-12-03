@@ -2,9 +2,11 @@ import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { CheckCircle } from 'lucide-react';
+import { PageHero } from '@/components/layout/page-hero';
 
 export const metadata: Metadata = {
-  title: 'Portfolio | Concepts On Concepts — Real Work, No Stock Photos',
+  alternates: { canonical: "https://conceptsonconcepts.net/portfolio" },
+  title: 'Portfolio — Selected Work',
   description: 'Browse real projects built by Concepts On Concepts — business builds, brand kits, websites, and cleaning in Pace, FL and beyond.',
 };
 
@@ -66,21 +68,14 @@ const galleryImages = [
 
 export default function PortfolioPage() {
   return (
-    <div className="bg-[#f7f3e3]">
+    <div className="bg-[#ffffff]">
 
-      {/* Hero */}
-      <section className="relative overflow-hidden bg-[#1a1a1a] pt-28 pb-20">
-        <div className="absolute inset-0 bg-linear-to-br from-[#f22f46]/25 via-transparent to-[#d4af37]/10" />
-        <div className="relative mx-auto max-w-7xl px-6">
-          <p className="mb-4 text-sm font-bold uppercase tracking-widest text-[#d4af37]">Portfolio</p>
-          <h1 className="headline-font max-w-4xl text-4xl font-black text-white sm:text-6xl">
-            Real Work. Real Results.<br />No Stock Photos.
-          </h1>
-          <p className="mt-6 max-w-2xl text-lg text-white/70">
-            Every project below is something we actually built, launched, or executed — for real clients in Pace, FL and beyond.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        label="Portfolio"
+        title="Real Work. Real Results. No Stock Photos."
+        subtitle="Every project below is something we actually built, launched, or executed — for real clients in Pace, FL and beyond."
+        overlay="dark"
+      />
 
       {/* Case Studies */}
       <section className="bg-white py-20">
@@ -90,7 +85,7 @@ export default function PortfolioPage() {
             {projects.map((project) => (
               <article key={project.title} className="group overflow-hidden rounded-2xl border border-[#f22f46]/10 bg-white shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg">
                 <div className="overflow-hidden">
-                  <Image src={project.img} alt={project.title} width={720} height={480} className="h-48 w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+                  <Image src={project.img} alt={project.title} width={720} height={480} className="h-48 w-full object-cover transition-transform duration-300 group-hover:scale-105" style={{ width: 'auto', height: 'auto' }} />
                 </div>
                 <div className="p-6">
                   <div className="mb-3 flex items-center justify-between">
@@ -110,13 +105,13 @@ export default function PortfolioPage() {
       </section>
 
       {/* Photo Gallery */}
-      <section className="bg-[#f7f3e3] py-20">
+      <section className="bg-[#ffffff] py-20">
         <div className="mx-auto max-w-7xl px-6">
           <h2 className="headline-font mb-12 text-3xl font-black text-[#f22f46] md:text-5xl">Project Gallery</h2>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {galleryImages.map((image) => (
               <figure key={image.src} className="group overflow-hidden rounded-2xl bg-white shadow-sm transition-all hover:shadow-lg">
-                <Image src={image.src} alt={image.caption} width={720} height={540} className="h-44 w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+                <Image src={image.src} alt={image.caption} width={720} height={540} className="h-44 w-full object-cover transition-transform duration-300 group-hover:scale-105" style={{ width: 'auto', height: 'auto' }} />
                 <figcaption className="px-4 py-3 text-sm font-semibold text-[#1a1a1a]/70">{image.caption}</figcaption>
               </figure>
             ))}
@@ -130,8 +125,8 @@ export default function PortfolioPage() {
           <h2 className="headline-font text-3xl font-black text-white md:text-5xl">Want Results Like These?</h2>
           <p className="mt-4 text-lg text-white/80">Let&apos;s build yours next.</p>
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-            <Link href="/signup" className="btn-lift ripple rounded-full bg-white px-8 py-4 font-bold text-[#f22f46]">Book Free Discovery Call</Link>
-            <Link href="/services/assistant-services" className="btn-lift rounded-full border-2 border-white px-8 py-4 font-bold text-white hover:bg-white hover:text-[#f22f46]">Hire Me For The Day</Link>
+            <Link href="/book" className="btn-lift ripple rounded-full bg-white px-8 py-4 font-bold text-[#f22f46]">Book Free Discovery Call</Link>
+            <Link href="/services/assistant-services" className="btn-lift rounded-full border-2 border-white px-8 py-4 font-bold text-white hover:bg-white hover:text-[#f22f46]">Hire Us For The Day</Link>
           </div>
         </div>
       </section>

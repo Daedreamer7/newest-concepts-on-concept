@@ -1,0 +1,46 @@
+{
+  "name": "Concepts On Concepts - Build the Damn Business",
+  "short_name": "Concepts",
+  "description": "From spark to stack — we build businesses and execute the daily grind. Business builds, VA services, launch kits, and growth systems.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f22f46",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/logo.PNG",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo.PNG",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["business", "productivity", "professional"],
+  "lang": "en-US",
+  "dir": "ltr",
+  "scope": "/",
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "Book a Call",
+      "short_name": "Book Call",
+      "description": "Schedule a free discovery call",
+      "url": "/book",
+      "icons": [{ "src": "/c+.favicon.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "View Services",
+      "short_name": "Services",
+      "description": "Browse our business building services",
+      "url": "/services",
+      "icons": [{ "src": "/c+.favicon.png", "sizes": "96x96" }]
+    }
+  ]
+}

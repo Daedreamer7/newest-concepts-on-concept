@@ -1,8 +1,10 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import { PageHero } from '@/components/layout/page-hero';
 
 export const metadata: Metadata = {
-  title: 'FAQ | Concepts On Concepts — Straight Answers, No BS',
+  alternates: { canonical: "https://conceptsonconcepts.net/faq" },
+  title: 'FAQ — Straight Answers',
   description: 'Everything you need to know about working with Concepts On Concepts — pricing, process, timelines, and local services in Pace, FL.',
 };
 
@@ -44,22 +46,34 @@ const faqSections = [
   },
 ];
 
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqSections.flatMap((section) =>
+    section.questions.map((faq) => ({
+      '@type': 'Question',
+      name: faq.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.a,
+      },
+    }))
+  ),
+};
+
 export default function FaqPage() {
   return (
-    <div className="bg-[#f7f3e3]">
+    <div className="bg-[#ffffff]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
 
-      {/* Hero */}
-      <section className="relative overflow-hidden bg-[#f22f46] pt-28 pb-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <p className="mb-4 text-sm font-bold uppercase tracking-widest text-white/70">FAQ</p>
-          <h1 className="headline-font max-w-3xl text-4xl font-black text-white sm:text-6xl">
-            Straight Answers.<br />No BS.
-          </h1>
-          <p className="mt-6 max-w-2xl text-lg text-white/80">
-            Everything you need to know about working with Concepts On Concepts. If your question is not here, book a free call and ask directly.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        label="FAQ"
+        title="Straight Answers. No BS."
+        subtitle="Everything you need to know about working with Concepts On Concepts. If your question is not here, book a free call and ask directly."
+      />
 
       {/* FAQ Sections */}
       <section className="bg-white py-20">
@@ -86,12 +100,12 @@ export default function FaqPage() {
       </section>
 
       {/* Still have questions */}
-      <section className="bg-[#f7f3e3] py-20">
+      <section className="bg-[#ffffff] py-20">
         <div className="mx-auto max-w-3xl px-6 text-center">
           <h2 className="headline-font text-3xl font-black text-[#f22f46] md:text-5xl">Still Have Questions?</h2>
           <p className="mt-4 text-lg text-[#1a1a1a]/70">The fastest answer is a free call. No pressure, no pitching — just real talk.</p>
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-            <Link href="/signup" className="btn-lift ripple rounded-full bg-[#f22f46] px-8 py-4 font-bold text-white">Book Free Discovery Call</Link>
+            <Link href="/book" className="btn-lift ripple rounded-full bg-[#f22f46] px-8 py-4 font-bold text-white">Book Free Discovery Call</Link>
             <Link href="/services" className="btn-lift rounded-full border-2 border-[#f22f46] px-8 py-4 font-bold text-[#f22f46] hover:bg-[#f22f46] hover:text-white">Browse Services</Link>
           </div>
         </div>

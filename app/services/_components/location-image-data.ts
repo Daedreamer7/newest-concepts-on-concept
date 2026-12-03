@@ -86,12 +86,12 @@ export const localSeoImages: LocalSeoImage[] = [
     caption: 'Before/after office transformation in Pace',
   },
   {
-    src: '/pace-fl-concepts-on-concepts-founder-portrait.svg',
+    src: '/concepts-on-concepts-founder-portrait.jpg',
     alt: 'Concepts On Concepts founder and business partner in Pace Florida',
     caption: 'Your business partner based in Pace, FL',
   },
   {
-    src: '/pace-fl-concepts-on-concepts-workspace-tools.svg',
+    src: '/modern-web-development-workspace-with-multiple-mon.png',
     alt: 'Concepts On Concepts workspace and business building tools in Pace Florida',
     caption: 'The workspace that builds businesses',
   },

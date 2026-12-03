@@ -1,27 +1,24 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import { PageHero } from '@/components/layout/page-hero';
+import { PageSection, SectionHeading } from '@/components/layout/page-section';
 
 export const metadata: Metadata = {
-  title: 'Process | Concepts On Concepts — From Call to Launch',
+  alternates: { canonical: "https://conceptsonconcepts.net/process" },
+  title: 'Our Process — From Call to Launch',
   description: 'Five clear steps from discovery call to full launch. No ghosting, no mystery timelines — real momentum for Pace, FL businesses and beyond.',
 };
 
 export default function ProcessPage() {
   return (
-    <div className="bg-[#f7f3e3]">
+    <div className="bg-[#ffffff]">
 
-      {/* Hero */}
-      <section className="relative overflow-hidden bg-[#f22f46] pt-28 pb-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <p className="mb-4 text-sm font-bold uppercase tracking-widest text-white/70">How We Work</p>
-          <h1 className="headline-font max-w-4xl text-4xl font-black text-white sm:text-6xl">
-            No BS Process.<br />Real Momentum.
-          </h1>
-          <p className="mt-6 max-w-2xl text-lg text-white/80">
-            Five steps from first call to full launch. No ghosting, no mystery timelines, no vanishing acts.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        label="How We Work"
+        title="NO BS PROCESS. REAL "
+        titleAccent="MOMENTUM."
+        subtitle="Five steps from first call to full launch. No ghosting, no mystery timelines, no vanishing acts."
+      />
 
       {/* Timeline */}
       <section className="bg-white py-24">
@@ -53,7 +50,7 @@ export default function ProcessPage() {
       </section>
 
       {/* What you get */}
-      <section className="bg-[#f7f3e3] py-20">
+      <section className="bg-[#ffffff] py-20">
         <div className="mx-auto max-w-7xl px-6">
           <h2 className="headline-font mb-12 text-center text-3xl font-black text-[#f22f46] md:text-5xl">What You Get at Every Step</h2>
           <div className="grid gap-6 md:grid-cols-3">
@@ -77,8 +74,8 @@ export default function ProcessPage() {
           <h2 className="headline-font text-3xl font-black text-white md:text-5xl">Step 1 Starts Here</h2>
           <p className="mt-4 text-lg text-white/80">Free discovery call. Zero pressure. Real clarity.</p>
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-            <Link href="/signup" className="btn-lift ripple rounded-full bg-white px-8 py-4 font-bold text-[#f22f46]">Book Free Discovery Call</Link>
-            <Link href="/services/assistant-services" className="btn-lift rounded-full border-2 border-white px-8 py-4 font-bold text-white hover:bg-white hover:text-[#f22f46]">Hire Me For The Day</Link>
+            <Link href="/book" className="btn-lift ripple rounded-full bg-white px-8 py-4 font-bold text-[#f22f46]">Book Free Discovery Call</Link>
+            <Link href="/services/assistant-services" className="btn-lift rounded-full border-2 border-white px-8 py-4 font-bold text-white hover:bg-white hover:text-[#f22f46]">Hire Us For The Day</Link>
           </div>
         </div>
       </section>

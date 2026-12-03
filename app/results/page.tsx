@@ -2,28 +2,23 @@ import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { CheckCircle } from 'lucide-react';
+import { PageHero } from '@/components/layout/page-hero';
 
 export const metadata: Metadata = {
-  title: 'Results | Concepts On Concepts — Real Wins, Real Numbers',
+  alternates: { canonical: "https://conceptsonconcepts.net/results" },
+  title: 'Results — Real Wins, Real Numbers',
   description: 'Case studies, metrics, and project photos from real clients in Pace, FL. See the results Concepts On Concepts delivers.',
 };
 
 export default function ResultsPage() {
   return (
-    <div className="bg-[#f7f3e3]">
+    <div className="bg-[#ffffff]">
 
-      {/* Hero */}
-      <section className="relative overflow-hidden bg-[#f22f46] pt-28 pb-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <p className="mb-4 text-sm font-bold uppercase tracking-widest text-white/70">Proof</p>
-          <h1 className="headline-font max-w-4xl text-4xl font-black text-white sm:text-6xl">
-            Real People. Real Wins.<br />2026 Energy.
-          </h1>
-          <p className="mt-6 max-w-2xl text-lg text-white/80">
-            Case studies, metrics, and project photos from real clients in Pace, FL and beyond.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        label="Proof"
+        title="Real People. Real Wins. 2026 Energy."
+        subtitle="Case studies, metrics, and project photos from real clients in Pace, FL and beyond."
+      />
 
       {/* Metrics */}
       <section className="bg-white py-20">
@@ -50,10 +45,10 @@ export default function ResultsPage() {
       </section>
 
       {/* Results Growth Chart */}
-      <section className="bg-[#f7f3e3] py-20">
+      <section className="bg-[#ffffff] py-20">
         <div className="mx-auto max-w-5xl px-6">
           <div className="overflow-hidden rounded-3xl border border-[#f22f46]/10 bg-white shadow-md">
-            <Image src="/pace-fl-concepts-on-concepts-results-growth.svg" alt="Concepts On Concepts client results growth" width={800} height={600} className="h-72 w-full object-cover md:h-96" />
+            <Image src="/pace-fl-concepts-on-concepts-results-growth.svg" alt="Concepts On Concepts client results growth" width={800} height={600} className="h-72 w-full object-cover md:h-96" style={{ width: 'auto', height: 'auto' }} />
           </div>
         </div>
       </section>
@@ -75,7 +70,7 @@ export default function ResultsPage() {
               { src: '/pace-fl-concepts-on-concepts-local-service-growth-01.jpg', caption: 'Local growth milestone' },
             ].map((image) => (
               <figure key={image.src} className="group overflow-hidden rounded-2xl border border-[#f22f46]/10 bg-white shadow-sm transition-all hover:shadow-lg">
-                <Image src={image.src} alt={image.caption} width={720} height={540} className="h-48 w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+                <Image src={image.src} alt={image.caption} width={720} height={540} className="h-48 w-full object-cover transition-transform duration-300 group-hover:scale-105" style={{ width: 'auto', height: 'auto' }} />
                 <figcaption className="px-4 py-3 text-sm font-semibold text-[#1a1a1a]/70">{image.caption}</figcaption>
               </figure>
             ))}
@@ -89,8 +84,8 @@ export default function ResultsPage() {
           <h2 className="headline-font text-3xl font-black text-white md:text-5xl">Want Results Like These?</h2>
           <p className="mt-4 text-lg text-white/60">Let&apos;s build yours. Free discovery call — zero pressure.</p>
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-            <Link href="/signup" className="btn-lift ripple rounded-full bg-[#f22f46] px-8 py-4 font-bold text-white">Book Free Discovery Call</Link>
-            <Link href="/services/assistant-services" className="btn-lift rounded-full bg-[#d4af37] px-8 py-4 font-bold text-[#1a1a1a]">Hire Me For The Day</Link>
+            <Link href="/book" className="btn-lift ripple rounded-full bg-[#f22f46] px-8 py-4 font-bold text-white">Book Free Discovery Call</Link>
+            <Link href="/services/assistant-services" className="btn-lift rounded-full bg-[#d4af37] px-8 py-4 font-bold text-[#1a1a1a]">Hire Us For The Day</Link>
           </div>
         </div>
       </section>

@@ -1,9 +1,11 @@
 import Link from 'next/link';
+import Image from 'next/image';
+import { ArrowRight } from 'lucide-react';
 import type { ReactNode } from 'react';
 
 export function ServicesPageChrome({ children }: { children: ReactNode }) {
   return (
-    <div className="bg-white text-rose-900">
+    <div className="bg-[#ffffff] text-[#1a1a1a]">
       {children}
     </div>
   );
@@ -13,24 +15,32 @@ export function ServiceHero({
   title,
   subtitle,
   current,
+  heroImage,
 }: {
   title: string;
   subtitle: string;
   current: string;
+  heroImage?: string;
 }) {
   return (
-    <section className="relative overflow-hidden border-b border-rose-200/80 bg-linear-to-br from-white via-white to-rose-50">
-      <div className="absolute -right-24 top-8 h-64 w-64 rounded-full bg-[#f22f46]/10 blur-3xl" />
-      <div className="mx-auto w-full max-w-7xl px-6 pb-16 pt-10">
-        <div className="mb-8 flex items-center gap-2 text-sm text-rose-700/80">
-          <Link href="/services" className="font-medium hover:text-[#f22f46]">
+    <section className="relative isolate min-h-[68vh] overflow-hidden bg-[#191817] text-white">
+      <Image src="/concepts-on-concepts-brand-hero-pace-fl.jpg" alt="" fill priority sizes="100vw" className="object-cover object-center" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#101010]/80 via-[#101010]/55 to-[#101010]/30" />
+      <div className="relative mx-auto w-full max-w-7xl px-6 pb-14 pt-32 md:pb-20">
+        <div className="mb-10 flex items-center gap-2 text-sm text-white/55">
+          <Link href="/services" className="font-medium hover:text-white">
             All Services
           </Link>
           <span>/</span>
           <span>{current}</span>
         </div>
-        <h1 className="max-w-4xl text-4xl font-black leading-[0.95] text-[#f22f46] sm:text-6xl">{title}</h1>
-        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-rose-900/80">{subtitle}</p>
+        <p className="text-xs font-bold uppercase tracking-[.22em] text-[#e3bd54]">Concepts On Concepts · {current}</p>
+        <h1 className="mt-5 max-w-5xl text-5xl font-black uppercase leading-[.92] tracking-[-.05em] text-white sm:text-6xl md:text-7xl">{title}</h1>
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-white/75 md:text-xl">{subtitle}</p>
+        <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+          <Link href="/book" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#f22f46] px-6 py-3.5 font-bold text-white">Talk through this service <ArrowRight className="h-4 w-4" /></Link>
+          <Link href="/pricing" className="inline-flex items-center justify-center rounded-full border border-white/35 px-6 py-3.5 font-bold text-white">How pricing works</Link>
+        </div>
         <TrustStrip />
       </div>
     </section>
@@ -39,10 +49,10 @@ export function ServiceHero({
 
 export function TrustStrip() {
   return (
-    <div className="mt-8 flex flex-wrap gap-3 rounded-2xl border border-rose-200/80 bg-white/55 p-4 text-sm backdrop-blur">
-      <span className="rounded-full bg-rose-100 px-3 py-1 font-semibold text-[#f22f46]">No ghosting guaranteed</span>
-      <span className="rounded-full bg-rose-100 px-3 py-1">Pace, FL local roots</span>
-      <span className="rounded-full bg-rose-100 px-3 py-1">Real execution, real follow-through</span>
+    <div className="mt-9 flex flex-wrap gap-3 text-xs font-semibold text-white/65">
+      <span className="rounded-full border border-white/15 bg-black/15 px-3 py-2">Scope agreed before work</span>
+      <span className="rounded-full border border-white/15 bg-black/15 px-3 py-2">Pace, Florida based</span>
+      <span className="rounded-full border border-white/15 bg-black/15 px-3 py-2">Clear files and handoff</span>
     </div>
   );
 }
@@ -50,18 +60,18 @@ export function TrustStrip() {
 export function FinalDualCta() {
   return (
     <section className="mx-auto mt-20 w-full max-w-7xl px-6 pb-20">
-      <div className="grid gap-4 rounded-3xl border border-rose-200 bg-white/70 p-6 backdrop-blur md:grid-cols-2">
+      <div className="grid gap-4 rounded-3xl border border-[#f22f46]/10 bg-white/70 p-6 backdrop-blur md:grid-cols-2">
         <Link
-          href="/signup"
-          className="rounded-2xl border border-rose-300 bg-[#f22f46] px-6 py-5 text-center text-base font-semibold text-white transition-transform hover:-translate-y-0.5"
+          href="/book"
+          className="rounded-2xl bg-[#f22f46] px-6 py-5 text-center text-base font-semibold text-white transition-transform hover:-translate-y-0.5"
         >
-          Full Discovery Call
+          Request a Discovery Call
         </Link>
         <Link
           href="/services/assistant-services"
-          className="rounded-2xl border border-rose-300 bg-rose-100 px-6 py-5 text-center text-base font-semibold text-[#f22f46] transition-transform hover:-translate-y-0.5"
+          className="rounded-2xl border border-[#f22f46]/20 bg-[#ffffff] px-6 py-5 text-center text-base font-semibold text-[#f22f46] transition-transform hover:-translate-y-0.5"
         >
-          Hire Me For The Day
+          Hire Us For The Day — $497
         </Link>
       </div>
     </section>
@@ -81,7 +91,7 @@ export function RelatedServices({
           <Link
             key={item.href}
             href={item.href}
-            className="rounded-2xl border border-rose-200 bg-white/65 p-5 text-base font-semibold text-rose-900 transition-all hover:-translate-y-1 hover:border-rose-300"
+            className="rounded-2xl border border-[#f22f46]/10 bg-white p-5 text-base font-semibold text-[#1a1a1a] transition-all hover:-translate-y-1 hover:border-[#f22f46]/30"
           >
             {item.label}
           </Link>
@@ -101,11 +111,11 @@ export function FaqAccordion({
       <h2 className="text-2xl font-black text-[#f22f46]">FAQs</h2>
       <div className="mt-6 space-y-3">
         {items.map((item) => (
-          <details key={item.q} className="rounded-2xl border border-rose-200 bg-white/70 p-5 backdrop-blur">
-            <summary className="cursor-pointer list-none text-base font-semibold text-rose-900">
+          <details key={item.q} className="rounded-2xl border border-[#f22f46]/10 bg-white p-5 backdrop-blur">
+            <summary className="cursor-pointer list-none text-base font-semibold text-[#1a1a1a]">
               {item.q}
             </summary>
-            <p className="mt-3 text-rose-900/80">{item.a}</p>
+            <p className="mt-3 text-[#1a1a1a]/70">{item.a}</p>
           </details>
         ))}
       </div>
