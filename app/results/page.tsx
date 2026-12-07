@@ -7,7 +7,7 @@ import { PageHero } from '@/components/layout/page-hero';
 export const metadata: Metadata = {
   alternates: { canonical: "https://conceptsonconcepts.net/results" },
   title: 'Results — Real Wins, Real Numbers',
-  description: 'Case studies, metrics, and project photos from real clients in Pace, FL. See the results Concepts On Concepts delivers.',
+  description: 'Case studies, metrics, and project photos from real clients in Florida. See the results Concepts On Concepts delivers.',
 };
 
 export default function ResultsPage() {
@@ -17,7 +17,7 @@ export default function ResultsPage() {
       <PageHero
         label="Proof"
         title="Real People. Real Wins. 2026 Energy."
-        subtitle="Case studies, metrics, and project photos from real clients in Pace, FL and beyond."
+        subtitle="Case studies, metrics, and project photos from real clients in Florida and beyond."
       />
 
       {/* Metrics */}
@@ -59,9 +59,9 @@ export default function ResultsPage() {
           <h2 className="headline-font mb-12 text-center text-3xl font-black text-[#f22f46] md:text-5xl">Project Gallery</h2>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              { src: '/pace-fl-concepts-on-concepts-brand-build-01.jpeg', caption: 'Brand build sprint in Pace, FL' },
+              { src: '/pace-fl-concepts-on-concepts-brand-build-01.jpeg', caption: 'Brand build sprint in Florida' },
               { src: '/pace-fl-concepts-on-concepts-website-dashboard-01.jpg', caption: 'Website and dashboard deliverable' },
-              { src: '/pace-fl-concepts-on-concepts-commercial-cleaning-01.jpg', caption: 'Commercial cleaning in Pace, FL' },
+              { src: '/pace-fl-concepts-on-concepts-commercial-cleaning-01.jpg', caption: 'Commercial cleaning in Florida' },
               { src: '/pace-fl-concepts-on-concepts-content-production-01.jpeg', caption: 'Content production workflow' },
               { src: '/pace-fl-concepts-on-concepts-virtual-assistant-workflow-01.jpeg', caption: 'VA workflow optimization' },
               { src: '/pace-fl-concepts-on-concepts-office-cleaning-before-after-01.jpeg', caption: 'Office cleaning before/after' },

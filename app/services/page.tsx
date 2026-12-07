@@ -3,18 +3,19 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { ArrowRight, Check } from 'lucide-react';
 import { services } from '@/lib/services';
+import { BusinessPackages } from '@/components/business-packages';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://conceptsonconcepts.net/services" },
   title: 'Services — Build, Launch, Run',
-  description: 'Explore business builds, launch kits, branding, websites, marketing, local SEO, assistant services, operations tools, and ongoing growth support.',
+  description: 'Explore four Business Solutions packages, Concepts AI Lab, websites, branding, marketing, operations, and ongoing support.',
 };
 
 export default function ServicesOverviewPage() {
   return (
     <div className="bg-[#ffffff] text-[#1a1a1a]">
-      <section className="relative isolate overflow-hidden bg-[#191817] px-6 pb-16 pt-32 text-white md:pb-24" style={{ backgroundImage: "linear-gradient(90deg, rgba(12,12,12,.88), rgba(12,12,12,.48)), url('/concepts-on-concepts-brand-hero-pace-fl.jpg')", backgroundPosition: 'center 38%', backgroundSize: 'cover' }}>
-        <div className="mx-auto max-w-7xl">
+      <section className="relative isolate overflow-hidden bg-[#191817] px-6 pb-16 pt-32 text-white md:pb-24" style={{ backgroundImage: "linear-gradient(90deg, rgba(12,12,12,.88), rgba(12,12,12,.48)), url('/concepts-on-concepts-brand-hero-pace-fl.jpg')", backgroundPosition: 'center top', backgroundSize: 'cover' }}>
+        <div className="mx-auto max-w-7xl -translate-y-10 md:-translate-y-16">
           <p className="text-xs font-bold uppercase tracking-[.22em] text-[#e3bd54]">Services, built around the work</p>
           <div className="mt-5 grid gap-8 md:grid-cols-[1.2fr_.8fr] md:items-end">
             <h1 className="max-w-4xl text-5xl font-black uppercase leading-[.9] tracking-[-.05em] md:text-7xl">The right help<br /><span className="text-[#f22f46]">for the next move.</span></h1>
@@ -23,7 +24,10 @@ export default function ServicesOverviewPage() {
         </div>
       </section>
 
+      <BusinessPackages />
+
       <section className="mx-auto max-w-7xl px-6 py-14 md:py-20">
+        <h2 className="mb-8 text-3xl font-black">Specialist services and custom projects</h2>
         <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           {services.map((service, index) => (
             <article key={service.slug} className="group flex flex-col overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-black/5 transition hover:-translate-y-1 hover:shadow-xl">

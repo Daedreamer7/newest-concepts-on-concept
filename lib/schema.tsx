@@ -40,7 +40,7 @@ export function serviceSchema({
       email: siteConfig.supportEmail,
     },
     areaServed: [
-      { '@type': 'City', name: 'Pace', containedInPlace: { '@type': 'State', name: 'Florida' } },
+      { '@type': 'AdministrativeArea', name: 'Florida' },
       { '@type': 'City', name: 'Pensacola', containedInPlace: { '@type': 'State', name: 'Florida' } },
       { '@type': 'City', name: 'Milton', containedInPlace: { '@type': 'State', name: 'Florida' } },
       { '@type': 'City', name: 'Gulf Breeze', containedInPlace: { '@type': 'State', name: 'Florida' } },
@@ -89,13 +89,6 @@ export function reviewSchema(reviews: Array<{
     url: BASE,
     telephone: `+1-${siteConfig.phone}`,
     email: siteConfig.supportEmail,
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: 'Pace',
-      addressRegion: 'FL',
-      postalCode: '32571',
-      addressCountry: 'US',
-    },
     aggregateRating: {
       '@type': 'AggregateRating',
       ratingValue: '5.0',
@@ -124,26 +117,14 @@ export function localBusinessSchema() {
     '@type': 'LocalBusiness',
     '@id': `${BASE}/#localbusiness`,
     name: siteConfig.name,
-    description: 'Business builds, virtual assistant services, launch kits, and marketing systems in Pace, Florida',
+    description: 'Business builds, virtual assistant services, launch kits, and marketing systems in Florida',
     url: BASE,
     telephone: `+1-${siteConfig.phone}`,
     email: siteConfig.supportEmail,
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: 'Pace',
-      addressRegion: 'FL',
-      postalCode: '32571',
-      addressCountry: 'US',
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: '30.5985',
-      longitude: '-87.1474',
-    },
     openingHours: 'Mo-Fr 09:00-17:00',
     priceRange: '$$$',
     areaServed: [
-      'Pace FL', 'Pensacola FL', 'Milton FL',
+      'Florida', 'Pensacola FL', 'Milton FL',
       'Gulf Breeze FL', 'Navarre FL', 'Santa Rosa County',
     ],
     sameAs: [

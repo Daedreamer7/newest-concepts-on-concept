@@ -11,8 +11,8 @@ export default function PrivacyPage() {
   return (
     <div className="bg-[#ffffff]">
 
-      <section className="pt-28 pb-16 text-white" style={{ backgroundImage: "linear-gradient(90deg, rgba(12,12,12,.88), rgba(12,12,12,.48)), url('/concepts-on-concepts-brand-hero-pace-fl.jpg')", backgroundPosition: 'center 38%', backgroundSize: 'cover' }}>
-        <div className="mx-auto max-w-7xl px-6">
+      <section className="pt-28 pb-16 text-white" style={{ backgroundImage: "linear-gradient(90deg, rgba(12,12,12,.88), rgba(12,12,12,.48)), url('/concepts-on-concepts-brand-hero-pace-fl.jpg')", backgroundPosition: 'center top', backgroundSize: 'cover' }}>
+        <div className="mx-auto max-w-7xl -translate-y-8 px-6 md:-translate-y-12">
           <h1 className="headline-font text-4xl font-black text-white sm:text-5xl">Privacy Policy</h1>
           <p className="mt-4 text-white/80">Last updated: November 2026</p>
         </div>

@@ -196,7 +196,7 @@ export default function MarketingServicesPage() {
             <div className="glassmorphism p-6 rounded-3xl fade-in neumorphic-hover">
               <div className="text-4xl mb-4">📍</div>
               <h3 className="text-2xl font-bold mb-3" style={{ color: 'var(--red)' }}>Local SEO</h3>
-              <p className="mb-4">Dominate local search. Google Business Profile, citations, reviews. Pace, FL focus.</p>
+              <p className="mb-4">Dominate local search. Google Business Profile, citations, reviews. Florida focus.</p>
               <Link href="/marketing/local-seo-pace-fl" className="text-sm font-semibold hover:underline" style={{ color: 'var(--red)' }}>
                 Full Details →
               </Link>

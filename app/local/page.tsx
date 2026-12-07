@@ -7,12 +7,12 @@ import { PageHero } from '@/components/layout/page-hero';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://conceptsonconcepts.net/local" },
-  title: 'Pace, FL Business Services',
-  description: 'Your local business partner in Pace, FL. Business builds, commercial cleaning, websites, and marketing for Northwest Florida.',
+  title: 'Florida Business Services',
+  description: 'Your local business partner in Florida. Business builds, commercial cleaning, websites, and marketing for Northwest Florida.',
 };
 
 const nearbyAreas = [
-  'Pace', 'Milton', 'Pensacola', 'Gulf Breeze', 'Navarre',
+  'Milton', 'Pensacola', 'Gulf Breeze', 'Navarre',
   'Cantonment', 'Jay', 'Crestview', 'Fort Walton Beach', 'Perdido Key',
 ];
 
@@ -22,8 +22,8 @@ export default function LocalPage() {
       <JsonLd data={localBusinessSchema()} />
 
       <PageHero
-        label="Pace, Florida"
-        title="Your Local Business Partner in Pace, FL."
+        label="Florida"
+        title="Your Local Business Partner in Florida."
         subtitle="We live here. We build here. From business creation to office cleaning — real execution by real people in your community."
       >
         <div className="mt-8 flex flex-col gap-4 sm:flex-row">
@@ -39,7 +39,7 @@ export default function LocalPage() {
           <div className="grid gap-6 md:grid-cols-3">
             {[
               { title: 'We Show Up', desc: 'Not a remote-only agency. We clean your office, sit at your table, and build alongside you.' },
-              { title: 'Local SEO Built In', desc: 'Every site and service we build is optimized for Pace, Milton, Pensacola, and NW Florida searches.' },
+              { title: 'Local SEO Built In', desc: 'Every site and service we build is optimized for Northwest Florida searches, including Milton and Pensacola.' },
               { title: 'Community Reputation', desc: 'Our name is on the line locally. That means no ghosting, no half-builds, no excuses.' },
             ].map((item) => (
               <div key={item.title} className="rounded-2xl border border-[#f22f46]/10 bg-white p-6 shadow-sm">
@@ -54,7 +54,7 @@ export default function LocalPage() {
       {/* Services for Local Businesses */}
       <section className="bg-[#ffffff] py-20">
         <div className="mx-auto max-w-7xl px-6">
-          <h2 className="headline-font mb-12 text-3xl font-black text-[#f22f46] md:text-5xl">What We Do for Pace Businesses</h2>
+          <h2 className="headline-font mb-12 text-3xl font-black text-[#f22f46] md:text-5xl">What We Do for Florida Businesses</h2>
           <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {[
               { title: 'Full Business Builds', desc: 'Idea to launch — brand, site, systems, marketing', href: '/services/business-builds' },
@@ -76,13 +76,13 @@ export default function LocalPage() {
       {/* Local Proof Gallery */}
       <section className="bg-white py-20">
         <div className="mx-auto max-w-7xl px-6">
-          <h2 className="headline-font mb-12 text-3xl font-black text-[#f22f46] md:text-5xl">Pace, FL Project Photos</h2>
+          <h2 className="headline-font mb-12 text-3xl font-black text-[#f22f46] md:text-5xl">Florida Project Photos</h2>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              { src: '/pace-fl-concepts-on-concepts-commercial-cleaning-01.jpg', caption: 'Commercial cleaning in Pace' },
+              { src: '/pace-fl-concepts-on-concepts-commercial-cleaning-01.jpg', caption: 'Commercial cleaning in Florida' },
               { src: '/pace-fl-concepts-on-concepts-brand-build-01.jpeg', caption: 'Brand build for local business' },
               { src: '/pace-fl-concepts-on-concepts-office-cleaning-before-after-01.jpeg', caption: 'Office before/after' },
-              { src: '/pace-fl-concepts-on-concepts-content-production-01.jpeg', caption: 'Content for Pace client' },
+              { src: '/pace-fl-concepts-on-concepts-content-production-01.jpeg', caption: 'Content for Florida client' },
             ].map((img) => (
               <figure key={img.src} className="overflow-hidden rounded-2xl border border-[#f22f46]/10 bg-white shadow-sm">
                 <Image src={img.src} alt={img.caption} width={720} height={540} className="h-44 w-full object-cover" />
@@ -97,7 +97,7 @@ export default function LocalPage() {
       <section className="bg-[#f22f46] py-20">
         <div className="mx-auto max-w-5xl px-6 text-center">
           <h2 className="headline-font mb-8 text-3xl font-black text-white md:text-5xl">Areas We Serve</h2>
-          <p className="mb-10 text-white/80">Based in Pace. Serving all of Northwest Florida.</p>
+          <p className="mb-10 text-white/80">Based in Florida. Serving all of Northwest Florida.</p>
           <div className="flex flex-wrap justify-center gap-3">
             {nearbyAreas.map((area) => (
               <span key={area} className="rounded-full bg-white/15 px-5 py-2 text-sm font-semibold text-white backdrop-blur">
@@ -115,7 +115,7 @@ export default function LocalPage() {
           <blockquote className="text-xl font-medium leading-relaxed text-[#1a1a1a]/80 italic">
             &ldquo;Finally someone local who actually does the work. Built my brand, cleaned my office, and set up my systems — all in the same month. No ghosting.&rdquo;
           </blockquote>
-          <p className="mt-4 font-bold text-[#f22f46]">— Local business owner, Pace FL</p>
+          <p className="mt-4 font-bold text-[#f22f46]">— Local business owner, Florida</p>
         </div>
       </section>
 
@@ -123,7 +123,7 @@ export default function LocalPage() {
       <section className="bg-[#1a1a1a] py-20">
         <div className="mx-auto max-w-3xl px-6 text-center">
           <h2 className="headline-font text-3xl font-black text-white md:text-5xl">Ready to Build Locally?</h2>
-          <p className="mt-4 text-lg text-white/60">Let&apos;s talk about what your Pace business needs.</p>
+          <p className="mt-4 text-lg text-white/60">Let&apos;s talk about what your Florida business needs.</p>
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
             <Link href="/book" className="btn-lift ripple rounded-full bg-[#f22f46] px-8 py-4 font-bold text-white">Book Free Discovery Call</Link>
             <Link href="/services/assistant-services" className="btn-lift rounded-full bg-[#d4af37] px-8 py-4 font-bold text-[#1a1a1a]">Hire Us For The Day</Link>

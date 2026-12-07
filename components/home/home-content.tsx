@@ -44,7 +44,7 @@ const stats = [
 const testimonials = [
   {
     name: 'Sarah Mitchell',
-    business: 'Pace Cleaning Pros',
+    business: 'Local Cleaning Pros',
     quote: 'From zero to $8,000/month in 6 weeks. They built everything — brand, website, booking system, and marketing.',
     rating: 5,
   },
@@ -128,7 +128,7 @@ export function HomeContent() {
             <VideoCard
               src="/concepts-on-concepts-team-in-action.mp4"
               title="Team In Action"
-              description="Watch how we build businesses from the ground up in Pace, FL"
+              description="Watch how we build businesses from the ground up in Florida"
               autoPlay
               muted
               loop
@@ -285,14 +285,14 @@ export function HomeContent() {
             <h2 className="headline-font text-4xl font-black tracking-tighter text-[#f22f46] md:text-5xl">
               What Our Clients Say
             </h2>
-            <p className="mt-4 text-lg text-[#1a1a1a]/70">Real results from real businesses in Pace, FL and beyond</p>
+            <p className="mt-4 text-lg text-[#1a1a1a]/70">Real results from real businesses in Florida and beyond</p>
           </motion.div>
 
           <div className="grid gap-8 md:grid-cols-3">
             {/* Video Testimonial */}
             <VideoCard
               src="/concepts-on-concepts-client-testimonial.mp4"
-              title="Sarah from Pace Cleaning Pros"
+              title="Sarah from Local Cleaning Pros"
               description="Watch how Sarah went from zero to $8k/month in 6 weeks"
               autoPlay
               muted
@@ -358,7 +358,7 @@ export function HomeContent() {
             {[
               { icon: Zap, label: 'First-time founders ready to build something real' },
               { icon: Users, label: 'Service businesses scaling from side hustle to full-time' },
-              { icon: Target, label: 'Local businesses in Pace, FL needing systems that work' },
+              { icon: Target, label: 'Local businesses in Florida needing systems that work' },
               { icon: CheckCircle, label: 'Owners drowning in admin who need real execution' },
             ].map((item, i) => (
               <motion.div

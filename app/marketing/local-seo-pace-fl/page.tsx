@@ -120,7 +120,7 @@ export default function MarketingLocalSeoPage() {
               <span className="text-3xl md:text-5xl">Get Found. Get Customers. Grow.</span>
             </h1>
             <p className="text-xl max-w-4xl mx-auto">
-              Pace FL Local SEO that actually works. We'll get you on page one of Google Maps, 
+              Florida Local SEO that actually works. We'll get you on page one of Google Maps,
               outrank your competitors, and bring in ready-to-buy customers from your area.
             </p>
           </div>
@@ -131,7 +131,7 @@ export default function MarketingLocalSeoPage() {
               <h3 className="text-xl font-bold mb-2" style={{ color: 'var(--red)' }}>Service Area</h3>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-center text-sm">
-              <div className="font-semibold">Pace FL</div>
+              <div className="font-semibold">Florida</div>
               <div className="font-semibold">Pensacola</div>
               <div className="font-semibold">Milton</div>
               <div className="font-semibold">Gulf Breeze</div>
@@ -376,7 +376,7 @@ export default function MarketingLocalSeoPage() {
           </h2>
           <p className="text-xl mb-12 text-white/80 fade-in">
             Stop losing customers to competitors. Let's get you on page one of Google Maps and 
-            bring in ready-to-buy customers from Pace, FL and beyond.
+            bring in ready-to-buy customers from Florida and beyond.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center fade-in">

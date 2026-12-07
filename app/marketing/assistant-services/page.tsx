@@ -173,7 +173,7 @@ export default function MarketingAssistantServicesPage() {
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="text-green-500">✓</span>
-                    <span>Pace, FL local or remote</span>
+                    <span>Florida local or remote</span>
                   </li>
                 </ul>
                 <Link href="/signup" className="btn-lift w-full px-6 py-3 rounded-full text-white font-semibold ripple text-center" style={{ backgroundColor: 'var(--gold)', color: 'var(--dark)' }}>

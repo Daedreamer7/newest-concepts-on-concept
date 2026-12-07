@@ -49,7 +49,7 @@ export function trackFormSubmit(formName: string) {
 }
 
 export function trackPhoneClick() {
-  trackEvent('phone_click', 'contact', '850-604-4705');
+  trackEvent('phone_click', 'contact', 'footer');
 }
 
 export function trackEmailClick() {

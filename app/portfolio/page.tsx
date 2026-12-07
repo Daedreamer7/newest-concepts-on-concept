@@ -7,7 +7,7 @@ import { PageHero } from '@/components/layout/page-hero';
 export const metadata: Metadata = {
   alternates: { canonical: "https://conceptsonconcepts.net/portfolio" },
   title: 'Portfolio — Selected Work',
-  description: 'Browse real projects built by Concepts On Concepts — business builds, brand kits, websites, and cleaning in Pace, FL and beyond.',
+  description: 'Browse real projects built by Concepts On Concepts — business builds, brand kits, websites, and cleaning in Florida and beyond.',
 };
 
 const projects = [
@@ -22,7 +22,7 @@ const projects = [
     title: 'Brand Identity Overhaul',
     type: 'Branding & Brand Kit',
     metric: '+250%',
-    desc: 'Complete rebrand for a Pace service business. New logo, color system, sales assets, and social templates. Website conversions jumped 250%.',
+    desc: 'Complete rebrand for a Florida service business. New logo, color system, sales assets, and social templates. Website conversions jumped 250%.',
     img: '/pace-fl-concepts-on-concepts-brand-build-01.jpeg',
   },
   {
@@ -50,7 +50,7 @@ const projects = [
     title: 'Office Transformation',
     type: 'Cleaning Execution',
     metric: '5-star reviews',
-    desc: 'Before/after commercial clean for a Pace office. Led to recurring monthly contract and referral chain.',
+    desc: 'Before/after commercial clean for a Florida office. Led to recurring monthly contract and referral chain.',
     img: '/pace-fl-concepts-on-concepts-office-cleaning-before-after-01.jpeg',
   },
 ];
@@ -73,7 +73,7 @@ export default function PortfolioPage() {
       <PageHero
         label="Portfolio"
         title="Real Work. Real Results. No Stock Photos."
-        subtitle="Every project below is something we actually built, launched, or executed — for real clients in Pace, FL and beyond."
+        subtitle="Every project below is something we actually built, launched, or executed — for real clients in Florida and beyond."
         overlay="dark"
       />
 

@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { useState, useEffect } from 'react';
 import { Dialog, DialogPanel, DialogTitle } from '@headlessui/react';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { Phone, X, Menu, ChevronRight, ArrowRight } from 'lucide-react';
+import { X, Menu, ChevronRight, ArrowRight } from 'lucide-react';
 
 const navLinks = [
   { href: '/', label: 'Home' },
@@ -21,8 +21,7 @@ const mobileExtraLinks = [
   { href: '/results', label: 'Results' },
   { href: '/portfolio', label: 'Portfolio' },
   { href: '/testimonials', label: 'Testimonials' },
-  { href: '/team', label: 'Team' },
-  { href: '/local', label: 'Local (Pace, FL)' },
+  { href: '/local', label: 'Local (Florida)' },
   { href: '/faq', label: 'FAQ' },
   { href: '/careers', label: 'Careers' },
 ];
@@ -64,7 +63,7 @@ export function GlobalHeader() {
               <motion.div whileHover={{ scale: 1.05 }} transition={{ type: 'spring', stiffness: 400, damping: 10 }}>
                 <Image src="/logo.PNG" alt="Concepts On Concepts" width={40} height={40} className="h-10 w-auto object-contain" />
               </motion.div>
-              <motion.span className={`text-lg font-bold hidden sm:inline-block tracking-tight ${isScrolled ? 'text-foreground' : 'text-white'}`} whileHover={{ scale: 1.02 }}>
+              <motion.span className={`whitespace-nowrap text-sm font-bold tracking-tight sm:text-lg ${isScrolled ? 'text-foreground' : 'text-white'}`} whileHover={{ scale: 1.02 }}>
                 Concepts on Concepts
               </motion.span>
             </Link>
@@ -84,6 +83,12 @@ export function GlobalHeader() {
           </nav>
 
           <div className="hidden md:flex items-center gap-3">
+            <Link
+              href="/login"
+              className={`rounded-full border px-4 py-2 text-sm font-bold transition hover:bg-white/10 ${isScrolled ? 'border-foreground/25 text-foreground' : 'border-white/45 text-white'}`}
+            >
+              Log in
+            </Link>
             <Link
               href="/book"
               className="inline-flex items-center gap-2 rounded-full bg-brand px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-brand/25 transition hover:opacity-90"
@@ -134,12 +139,13 @@ export function GlobalHeader() {
           </div>
 
           <div className="border-t border-border p-4 space-y-3">
-            <a
-              href="tel:+1-850-604-4705"
-              className="flex items-center justify-center gap-2 rounded-xl border border-border px-4 py-3 text-sm font-semibold text-foreground transition hover:bg-foreground/5"
+            <Link
+              href="/login"
+              onClick={() => setOpen(false)}
+              className="flex items-center justify-center rounded-xl border border-border px-4 py-3 text-sm font-bold text-foreground transition hover:bg-foreground/5"
             >
-              <Phone className="h-4 w-4" /> (850) 604-4705
-            </a>
+              Log in
+            </Link>
             <Link
               href="/book"
               onClick={() => setOpen(false)}

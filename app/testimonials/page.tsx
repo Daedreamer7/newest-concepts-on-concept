@@ -8,7 +8,7 @@ import { PageHero } from '@/components/layout/page-hero';
 export const metadata: Metadata = {
   alternates: { canonical: "https://conceptsonconcepts.net/testimonials" },
   title: 'Client Testimonials | Concepts On Concepts — Real Success Stories',
-  description: 'Read what real clients say about Concepts On Concepts. Business builds, VA services, and launch kits that deliver real results in Pace, FL and beyond.',
+  description: 'Read what real clients say about Concepts On Concepts. Business builds, VA services, and launch kits that deliver real results in Florida and beyond.',
   openGraph: {
     title: 'Client Testimonials | Concepts On Concepts',
     description: 'Real success stories from real clients. See how we help businesses grow from idea to profitable reality.',
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 const testimonials = [
   {
     name: 'Sarah Mitchell',
-    business: 'Pace Cleaning Pros',
+    business: 'Local Cleaning Pros',
     type: 'Full Business Build',
     image: '/concepts-on-concepts-founder-portrait.jpg',
     rating: 5,
@@ -31,7 +31,7 @@ const testimonials = [
       'Hired first employee'
     ],
     video: true,
-    location: 'Pace, FL'
+    location: 'Florida'
   },
   {
     name: 'Marcus Rodriguez',
@@ -111,7 +111,7 @@ const testimonials = [
       '5-star review management'
     ],
     video: false,
-    location: 'Pace, FL'
+    location: 'Florida'
   }
 ];
 
@@ -132,7 +132,7 @@ export default function TestimonialsPage() {
       <PageHero
         label="Social Proof"
         title="Real Clients. Real Results."
-        subtitle="Don't take our word for it. Hear from business owners in Pace, FL and beyond who turned their ideas into profitable realities with Concepts On Concepts."
+        subtitle="Don't take our word for it. Hear from business owners in Florida and beyond who turned their ideas into profitable realities with Concepts On Concepts."
       />
 
       {/* Stats Bar */}

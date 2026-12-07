@@ -177,7 +177,7 @@ export default function MarketingPage() {
           </div>
           
           <div className="glassmorphism px-6 py-3 rounded-full inline-block">
-            <span className="text-sm">Pace, FL • Real Humans • 2026 Energy</span>
+            <span className="text-sm">Florida • Real Humans • 2026 Energy</span>
           </div>
         </div>
       </section>

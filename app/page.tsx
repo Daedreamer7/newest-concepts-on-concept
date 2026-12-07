@@ -4,9 +4,9 @@ import { Home2026 } from '@/components/home/home-2026';
 export const metadata: Metadata = {
   title: 'Build the thing. Make it work.',
   description:
-    'Branding, websites, business systems, marketing, local SEO, and hands-on support for ambitious small businesses. Based in Pace, Florida; available remotely.',
+    'Branding, websites, business systems, marketing, local SEO, and hands-on support for ambitious small businesses. Based in Florida; available remotely.',
   openGraph: {
-    title: 'Concepts On Concepts — Build, Launch & Run Your Business | Pace, FL',
+    title: 'Concepts On Concepts — Build, Launch & Run Your Business | Florida',
     description:
       'Branding, websites, business systems, marketing, local SEO, and hands-on support for ambitious small businesses.',
     url: 'https://conceptsonconcepts.net',

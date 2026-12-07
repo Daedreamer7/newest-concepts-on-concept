@@ -21,18 +21,18 @@ export function HomeHero() {
       <motion.div style={{ opacity: heroOpacity, scale: heroScale }} className="absolute inset-0">
         <Image
           src="/concepts-on-concepts-brand-hero-pace-fl.jpg"
-          alt="Concepts On Concepts team in action in Pace Florida"
+          alt="Concepts On Concepts team in action in Florida"
           fill
           sizes="100vw"
-          className="object-cover"
+          className="object-cover object-top"
           priority
         />
         <div className="absolute inset-0 bg-linear-to-r from-[#f22f46]/90 via-[#f22f46]/70 to-[#1a1a1a]/60" />
       </motion.div>
 
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-6 pb-16 pt-32">
+      <div className="relative z-10 mx-auto w-full max-w-7xl -translate-y-12 px-6 pb-16 pt-32 md:-translate-y-20">
         <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} className="mb-5 text-sm font-bold uppercase tracking-[0.22em] text-white/80">
-          Pace, FL • Business Build Studio
+          Florida • Business Build Studio
         </motion.p>
 
         <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }} className="headline-font kinetic-text mb-6 max-w-4xl text-[3.5rem] font-black leading-[0.88] text-white sm:text-[5rem] md:text-[6.5rem] xl:text-[8rem]">
@@ -61,7 +61,7 @@ export function HomeHero() {
         </motion.div>
 
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1 }} className="mt-10 flex flex-wrap items-center gap-3 text-sm">
-          <span className="badge badge-outline border-white/50 bg-white/10 px-3 py-3 text-white"><MapPin className="mr-1 h-4 w-4" /> Pace, FL</span>
+          <span className="badge badge-outline border-white/50 bg-white/10 px-3 py-3 text-white"><MapPin className="mr-1 h-4 w-4" /> Florida</span>
           <span className="badge badge-outline border-white/50 bg-white/10 px-3 py-3 text-white"><Users className="mr-1 h-4 w-4" /> Real Humans</span>
           <span className="badge badge-outline border-white/50 bg-white/10 px-3 py-3 text-white"><Zap className="mr-1 h-4 w-4" /> Clear next steps</span>
         </motion.div>
@@ -69,7 +69,7 @@ export function HomeHero() {
         <div className="mt-10 grid max-w-3xl gap-4 sm:grid-cols-3">
           {heroThumbs.map((src, i) => (
             <motion.div key={src} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.1 + i * 0.15 }} className="card relative overflow-hidden border border-white/30 bg-white/10 shadow-xl backdrop-blur h-24 md:h-32">
-              <Image src={src} alt="Concepts On Concepts project in Pace FL" width={320} height={220} className="h-full w-full object-cover" loading="eager" />
+              <Image src={src} alt="Concepts On Concepts project in Florida" width={320} height={220} className="h-full w-full object-cover" loading="eager" />
             </motion.div>
           ))}
         </div>

@@ -6,11 +6,11 @@ import { PageHero } from '@/components/layout/page-hero';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://conceptsonconcepts.net/careers" },
-  title: 'Careers — Join Our Team in Pace, FL',
-  description: 'Join the Concepts On Concepts team. We\'re hiring business builders, marketers, developers, and operations experts in Pace, Florida. Build your career with us.',
+  title: 'Careers — Join Our Team in Florida',
+  description: 'Join the Concepts On Concepts team. We\'re hiring business builders, marketers, developers, and operations experts in Florida. Build your career with us.',
   openGraph: {
     title: 'Careers | Concepts On Concepts',
-    description: 'Join our team of business builders and innovators in Pace, FL.',
+    description: 'Join our team of business builders and innovators in Florida.',
     images: ['/concepts-on-concepts-social-card.jpg'],
   },
 };
@@ -20,7 +20,7 @@ const openPositions = [
     title: 'Business Development Specialist',
     department: 'Sales & Marketing',
     type: 'Full-Time',
-    location: 'Pace, FL',
+    location: 'Florida',
     experience: '2-3 years',
     salary: '$60,000 - $80,000',
     description: 'Help local businesses grow through our proven business building systems.',
@@ -47,7 +47,7 @@ const openPositions = [
     title: 'Digital Marketing Manager',
     department: 'Marketing',
     type: 'Full-Time',
-    location: 'Remote (Pace, FL preferred)',
+    location: 'Remote (Florida preferred)',
     experience: '3-5 years',
     salary: '$65,000 - $85,000',
     description: 'Lead digital marketing strategies for our clients and internal marketing.',
@@ -74,7 +74,7 @@ const openPositions = [
     title: 'Virtual Assistant Team Lead',
     department: 'Operations',
     type: 'Full-Time',
-    location: 'Pace, FL',
+    location: 'Florida',
     experience: '3+ years',
     salary: '$50,000 - $65,000',
     description: 'Lead our VA team and ensure exceptional service delivery for clients.',

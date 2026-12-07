@@ -6,8 +6,9 @@ import { PageHero } from '@/components/layout/page-hero';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://conceptsonconcepts.net/team" },
+  robots: { index: false, follow: false },
   title: 'Meet the Team — Business Building',
-  description: 'Meet the team behind Concepts On Concepts. Business builders, marketers, and operations experts dedicated to your success in Pace, FL.',
+  description: 'Meet the team behind Concepts On Concepts. Business builders, marketers, and operations experts dedicated to your success in Florida.',
   openGraph: {
     title: 'Meet Our Team | Concepts On Concepts',
     description: 'The experts who turn your business ideas into profitable realities.',
@@ -42,7 +43,7 @@ const teamMembers = [
       phone: '+1-850-555-0123',
       linkedin: 'linkedin.com/in/alexthompson'
     },
-    location: 'Pace, FL'
+    location: 'Florida'
   },
   {
     name: 'Sarah Chen',
@@ -98,7 +99,7 @@ const teamMembers = [
       phone: '+1-850-555-0125',
       linkedin: 'linkedin.com/in/marcusrodriguez'
     },
-    location: 'Pace, FL'
+    location: 'Florida'
   },
   {
     name: 'Jennifer Foster',
@@ -183,7 +184,7 @@ const teamMembers = [
       phone: '+1-850-555-0128',
       linkedin: 'linkedin.com/in/amandamitchell'
     },
-    location: 'Pace, FL'
+    location: 'Florida'
   }
 ];
 
@@ -194,7 +195,7 @@ export default function TeamPage() {
       <PageHero
         label="The Experts"
         title="Meet Your Dream Team"
-        subtitle="Business builders, marketers, designers, and operations experts dedicated to turning your ideas into profitable realities. Based right here in Pace, FL."
+        subtitle="Business builders, marketers, designers, and operations experts dedicated to turning your ideas into profitable realities. Based right here in Florida."
       />
 
       {/* Team Stats */}

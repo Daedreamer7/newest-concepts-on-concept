@@ -9,11 +9,11 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://conceptsonconcepts.net/blog" },
   title: 'Blog — Business Building Insights',
   description:
-    'Actionable guides on starting a business, local SEO, branding, websites, and operations. Real strategies from Pace, FL — no fluff.',
+    'Actionable guides on starting a business, local SEO, branding, websites, and operations. Real strategies from Florida — no fluff.',
   openGraph: {
     title: 'Blog | Concepts On Concepts',
     description:
-      'Business building insights, local SEO guides, and growth strategies from Pace, FL.',
+      'Business building insights, local SEO guides, and growth strategies from Florida.',
     images: ['/concepts-on-concepts-social-card.jpg'],
   },
 };

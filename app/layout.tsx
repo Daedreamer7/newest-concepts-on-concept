@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { SiteShell } from "@/components/layout/site-shell";
+import { siteConfig } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -9,14 +10,14 @@ export const metadata: Metadata = {
     template: "%s | Concepts On Concepts"
   },
   description:
-    "Branding, websites, business systems, marketing, local SEO, and execution support for ambitious small businesses. Based in Pace, Florida; available remotely.",
+    "Branding, websites, business systems, marketing, local SEO, and execution support for ambitious small businesses. Based in Florida; available remotely.",
   keywords: [
     "business builds",
     "virtual assistant",
     "launch kits", 
     "marketing systems",
     "local SEO",
-    "Pace FL",
+    "Florida",
     "business development",
     "branding",
     "website development",
@@ -112,7 +113,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     width: 512,
                     height: 512,
                   },
-                  description: "Branding, websites, business systems, marketing, local SEO, and execution support in Pace, Florida and remotely.",
+                  description: "Branding, websites, business systems, marketing, local SEO, and execution support in Florida and remotely.",
                   sameAs: [
                     "https://twitter.com/conceptsonconcepts",
                     "https://linkedin.com/company/conceptsonconcepts",
@@ -120,42 +121,35 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                   ],
                   contactPoint: {
                     "@type": "ContactPoint",
-                    telephone: "+1-850-604-4705",
+                    telephone: `+1-${siteConfig.phone}`,
                     contactType: "customer service",
                     email: "hello@conceptsonconcepts.net",
                     availableLanguage: ["English"]
                   },
                   areaServed: {
                     "@type": "Place",
-                    name: "Pace, FL"
+                    name: "Florida"
                   }
                 },
                 {
                   "@type": "LocalBusiness",
                   "@id": "https://conceptsonconcepts.net/#localbusiness",
                   name: "Concepts On Concepts",
-                  description: "Branding, websites, business systems, marketing, local SEO, and execution support in Pace, Florida and remotely.",
+                  description: "Branding, websites, business systems, marketing, local SEO, and execution support in Florida and remotely.",
                   url: "https://conceptsonconcepts.net",
-                  telephone: "+1-850-604-4705",
+                  telephone: `+1-${siteConfig.phone}`,
                   email: "hello@conceptsonconcepts.net",
                   address: {
                     "@type": "PostalAddress",
-                    addressLocality: "Pace",
                     addressRegion: "FL",
-                    postalCode: "32571",
                     addressCountry: "US"
-                  },
-                  geo: {
-                    "@type": "GeoCoordinates",
-                    latitude: "30.5985",
-                    longitude: "-87.1474"
                   },
                   openingHours: "Mo-Fr 09:00-17:00",
                   priceRange: "$$$",
                   paymentAccepted: ["Cash", "Credit Card", "Check"],
                   currenciesAccepted: "USD",
                   serviceArea: [
-                    "Pace FL",
+                    "Florida",
                     "Pensacola FL", 
                     "Milton FL",
                     "Gulf Breeze FL",
@@ -182,7 +176,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                   ],
                   areaServed: {
                     "@type": "Place",
-                    name: "Pace, FL and surrounding areas"
+                    name: "Florida and surrounding areas"
                   }
                 },
                 {

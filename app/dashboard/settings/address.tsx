@@ -18,7 +18,7 @@ export function Address() {
         defaultValue="147 Catalyst Ave"
         className="col-span-2"
       />
-      <Input aria-label="City" name="city" placeholder="City" defaultValue="Pace" className="col-span-2" />
+      <Input aria-label="City" name="city" placeholder="City" className="col-span-2" />
       <Listbox aria-label="Region" name="region" placeholder="Region" defaultValue="Florida">
         {country.regions.map((region) => (
           <ListboxOption key={region} value={region}>

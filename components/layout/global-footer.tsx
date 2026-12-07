@@ -13,7 +13,6 @@ const footerColumns = [
     heading: 'Company',
     links: [
       { href: '/about', label: 'About Us' },
-      { href: '/team', label: 'Our Team' },
       { href: '/process', label: 'Our Process' },
       { href: '/results', label: 'Results' },
       { href: '/portfolio', label: 'Portfolio' },
@@ -29,7 +28,7 @@ const footerColumns = [
       { href: '/pricing', label: 'Pricing' },
       { href: '/book', label: 'Book a Call' },
       { href: '/faq', label: 'FAQ' },
-      { href: '/local', label: 'Local (Pace, FL)' },
+      { href: '/local', label: 'Local (Florida)' },
       { href: '/privacy', label: 'Privacy Policy' },
       { href: '/terms', label: 'Terms of Service' },
     ],
@@ -116,14 +115,14 @@ export function GlobalFooter() {
             </p>
 
             <div className="mt-6 space-y-3">
-              <a href="tel:+1-850-604-4705" className="flex items-center gap-2.5 text-sm text-white/60 transition hover:text-white">
-                <Phone className="h-4 w-4 text-[#f22f46]" /> (850) 604-4705
+              <a href={`tel:+1-${siteConfig.phone}`} className="flex items-center gap-2.5 text-sm text-white/60 transition hover:text-white">
+                <Phone className="h-4 w-4 text-[#f22f46]" /> Call now
               </a>
               <a href="mailto:hello@conceptsonconcepts.net" className="flex items-center gap-2.5 text-sm text-white/60 transition hover:text-white">
                 <Mail className="h-4 w-4 text-[#f22f46]" /> hello@conceptsonconcepts.net
               </a>
               <div className="flex items-center gap-2.5 text-sm text-white/60">
-                <MapPin className="h-4 w-4 text-[#f22f46]" /> Pace, FL 32571
+                <MapPin className="h-4 w-4 text-[#f22f46]" /> Based in Florida
               </div>
               <div className="flex items-center gap-2.5 text-sm text-white/60">
                 <Clock className="h-4 w-4 text-[#f22f46]" /> Mon–Fri 9am–5pm CST

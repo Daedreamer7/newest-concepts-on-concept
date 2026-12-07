@@ -1,3 +1,5 @@
+import { aiLabServices } from './packages';
+
 export type ServiceSection = {
   title: string;
   bullets: string[];
@@ -21,6 +23,28 @@ export type ServiceData = {
 
 export const services: ServiceData[] = [
   {
+    slug: 'ai-lab',
+    current: 'Concepts AI Lab',
+    metaTitle: 'Concepts AI Lab — Data, Intelligence & Development',
+    metaDescription: 'Dataset development, AI model training, fine-tuning, custom knowledge systems, and deployment for business. Scope an AI project with Concepts On Concepts.',
+    title: 'Data. Intelligence. Development.',
+    subtitle: 'We build, train, customize, and deploy intelligent systems. Start with your business problem, your data, and a clear plan for evaluating the result.',
+    quote: 'Build the AI that businesses use.',
+    serviceDescription: 'AI development services including dataset engineering, model training, fine-tuning, retrieval-augmented knowledge systems, deployment, and integration.',
+    heroImage: '/concepts-workflow-visual.png',
+    sections: aiLabServices.map((service) => ({ title: service.name, bullets: service.features })),
+    related: [
+      { href: '/book?service=ai-lab', label: 'Scope an AI Lab project' },
+      { href: '/pricing#business-packages', label: 'Business Solutions packages' },
+      { href: '/services/operations', label: 'Operations & Custom Tools' },
+    ],
+    faqs: [
+      { q: 'How is AI development priced?', a: 'AI Lab projects are custom-scoped separately from the Business Solutions packages. We agree on the data, deliverables, evaluation criteria, timeline, and costs before work begins. Hosting, software, and compute costs are disclosed separately.' },
+      { q: 'Does every project need model training?', a: 'No. A knowledge system can retrieve relevant company information without retraining a model. We can start with existing models, retrieval, or fine-tuning depending on the task and available data.' },
+      { q: 'Can you build around our industry information?', a: 'Yes. We can scope systems around product catalogs, specifications, company documents, and business workflows. Discovery establishes what data is available and how the system will be evaluated.' },
+    ],
+  },
+  {
     slug: 'business-builds',
     current: 'Done-For-You Business Builds',
     metaTitle: 'Business Builds | Concepts On Concepts — Idea to Launch',
@@ -28,7 +52,7 @@ export const services: ServiceData[] = [
     title: 'Hand It Over. We Build the Whole Damn Business.',
     subtitle: 'You bring the idea (or spark). We deliver: brand, website, offer, systems, marketing, and launch plan. Ready to run and get paid.',
     quote: 'Turn the big idea into a business with working parts.',
-    serviceDescription: 'Complete done-for-you business creation from concept to launch including branding, website, systems, marketing, and operations setup in Pace, Florida.',
+    serviceDescription: 'Complete done-for-you business creation from concept to launch including branding, website, systems, marketing, and operations setup in Florida.',
     price: '9997',
     heroImage: '/pace-fl-concepts-on-concepts-brand-build-01.jpeg',
     sections: [
@@ -45,7 +69,7 @@ export const services: ServiceData[] = [
         title: 'Custom Converting Website + SEO',
         bullets: [
           'Mobile-first custom website — no templates, real builds that sell',
-          'SEO foundations baked in from day one for local Pace, FL search',
+          'SEO foundations baked in from day one for local Florida search',
           'Landing pages optimized for conversion and lead capture',
           'Integrated with your CRM, booking, and marketing systems',
         ],
@@ -88,7 +112,7 @@ export const services: ServiceData[] = [
       { q: 'How quickly can this start?', a: 'Most projects kick off within a week after discovery and scope lock. You get a custom blueprint within 48 hours of your call.' },
       { q: 'Do I need a finished idea first?', a: 'No. We take raw ideas and shape them into launch-ready business structures. That is literally the point.' },
       { q: 'How much does a full build cost?', a: 'Every build is custom-quoted after your discovery call. Pricing depends on scope. We are transparent about costs before you commit.' },
-      { q: 'Do you only work in Pace, FL?', a: 'Pace is home base, but we build for clients across NW Florida and remotely nationwide.' },
+      { q: 'Do you only work in Florida?', a: 'Florida is home base, but we build for clients across NW Florida and remotely nationwide.' },
       { q: 'Can I start smaller and upgrade later?', a: 'Absolutely. Many clients start with a brand kit or launch kit, then upgrade to a full build once revenue comes in.' },
     ],
   },
@@ -96,11 +120,11 @@ export const services: ServiceData[] = [
     slug: 'assistant-services',
     current: 'Assistant & Done-For-You Services',
     metaTitle: 'Assistant Services | Concepts On Concepts — Flat-Rate Execution',
-    metaDescription: 'Hire by the day or month. VA support, commercial cleaning, content production, and admin execution in Pace, FL.',
+    metaDescription: 'Hire by the day or month. VA support, commercial cleaning, content production, and admin execution in Florida.',
     title: 'Instant Execution. Flat-Rate or Retainer.',
     subtitle: 'We roll up our sleeves so you can focus on growth. Hire us by the day, hour, or month for direct execution — VA, cleaning, content, or all three.',
     quote: 'Practical help for the work sitting on your list.',
-    serviceDescription: 'Virtual assistant services, commercial cleaning, content production, and administrative execution available by the day or monthly retainer in Pace, Florida.',
+    serviceDescription: 'Virtual assistant services, commercial cleaning, content production, and administrative execution available by the day or monthly retainer in Florida.',
     price: '497',
     heroImage: '/pace-fl-concepts-on-concepts-virtual-assistant-workflow-01.jpeg',
     sections: [
@@ -127,7 +151,7 @@ export const services: ServiceData[] = [
         bullets: [
           'Professional deep cleans for offices and commercial spaces',
           'Post-construction or move-in/out cleaning',
-          'Recurring office maintenance (Pace, FL and nearby)',
+          'Recurring office maintenance (Florida and nearby)',
           'Before/after photos always included as proof',
         ],
       },
@@ -160,7 +184,7 @@ export const services: ServiceData[] = [
       { q: 'What can be done in one day?', a: 'A lot. We scope priority outcomes first, then execute a focused sprint. Admin cleanup, content batching, light cleaning, outreach — all fair game.' },
       { q: 'Can I convert day work into retainer support?', a: 'Yes. Many clients start with a day and roll into a monthly package once they see the value.' },
       { q: 'Do you provide before/after proof?', a: 'Yes, especially for cleaning and visual deliverables. Every job gets delivery checklists and documentation.' },
-      { q: 'Is cleaning available outside Pace?', a: 'We cover Pace, Milton, Pensacola, and nearby areas. Ask about your location on the call.' },
+      { q: 'Is cleaning available outside Northwest Florida?', a: 'We cover Milton, Pensacola, and nearby communities across Northwest Florida. Ask about your location on the call.' },
       { q: 'Can this tie into a bigger build?', a: 'Absolutely. Many clients hire for a day first, then upgrade into a full business build or launch kit.' },
     ],
   },
@@ -172,7 +196,7 @@ export const services: ServiceData[] = [
     title: 'Fast-Cash Hustles. Launched in Weeks.',
     subtitle: 'Turn local services into real businesses with structured pricing, outreach, and booking systems that move quickly.',
     quote: 'A real offer. A clear first move. A launch plan you can use.',
-    serviceDescription: 'Fast-launch kits for cleaning and local home-service businesses including pricing, scripts, outreach systems, and booking setup in Pace, Florida.',
+    serviceDescription: 'Fast-launch kits for cleaning and local home-service businesses including pricing, scripts, outreach systems, and booking setup in Florida.',
     heroImage: '/pace-fl-concepts-on-concepts-business-launch-kit-01.jpg',
     sections: [
       {
@@ -222,7 +246,7 @@ export const services: ServiceData[] = [
     title: 'Websites Built to Convert — Not Just Look Pretty.',
     subtitle: 'Custom mobile-first builds with clear offers, strong structure, and SEO foundations baked in from launch.',
     quote: 'Your site should sell, schedule, and support operations — not sit there looking expensive.',
-    serviceDescription: 'Custom mobile-first website development with SEO foundations, booking integration, and conversion optimization for businesses in Pace, Florida.',
+    serviceDescription: 'Custom mobile-first website development with SEO foundations, booking integration, and conversion optimization for businesses in Florida.',
     heroImage: '/pace-fl-concepts-on-concepts-website-dashboard-01.jpg',
     sections: [
       {
@@ -237,7 +261,7 @@ export const services: ServiceData[] = [
       {
         title: 'SEO + Local Presence',
         bullets: [
-          'On-page structure with local relevance for Pace, FL visibility',
+          'On-page structure with local relevance for Florida visibility',
           'Search-friendly metadata and service route architecture',
           'Internal linking between services and conversion points',
           'Foundation-level technical setup for future growth',
@@ -272,7 +296,7 @@ export const services: ServiceData[] = [
     title: 'Get Seen. Get Paid. Systems, Not Just Posts.',
     subtitle: 'We build positioning, message architecture, and campaign frameworks that drive demand without chaos.',
     quote: 'From short-form hooks to conversion paths, every move ties back to revenue.',
-    serviceDescription: 'Marketing systems including positioning, messaging, campaign frameworks, content strategy, and social media management for businesses in Pace, Florida.',
+    serviceDescription: 'Marketing systems including positioning, messaging, campaign frameworks, content strategy, and social media management for businesses in Florida.',
     heroImage: '/pace-fl-concepts-on-concepts-marketing-system-01.jpg',
     sections: [
       {
@@ -322,7 +346,7 @@ export const services: ServiceData[] = [
     title: 'Look Like a Real Company From Day One.',
     subtitle: 'We build premium identity systems so your business feels credible, sharp, and ready to sell from the first touchpoint.',
     quote: 'No side-hustle vibes. Clean, bold identity that supports higher-ticket trust.',
-    serviceDescription: 'Brand identity design including logo suite, visual direction, voice guidelines, sales assets, and social media templates for businesses in Pace, Florida.',
+    serviceDescription: 'Brand identity design including logo suite, visual direction, voice guidelines, sales assets, and social media templates for businesses in Florida.',
     heroImage: '/concepts-on-concepts-brand-hero-pace-fl.jpg',
     sections: [
       {
@@ -348,7 +372,7 @@ export const services: ServiceData[] = [
         bullets: [
           'Structured to flow directly into website and marketing builds',
           'Optional expansion into full business build package',
-          'Local-first brand language for Pace, FL credibility',
+          'Local-first brand language for Florida credibility',
           'Clear handoff files and usage guidelines',
         ],
       },
@@ -366,13 +390,13 @@ export const services: ServiceData[] = [
   },
   {
     slug: 'local-seo',
-    current: 'Local SEO in Pace, FL',
-    metaTitle: 'Local SEO | Concepts On Concepts — Dominate Pace, FL Search',
-    metaDescription: 'GBP optimization, review velocity, citations, and hyper-local pages for Pace, FL service businesses. Turn visibility into clients.',
-    title: 'Dominate Local Search in Pace, FL.',
+    current: 'Local SEO in Florida',
+    metaTitle: 'Local SEO | Concepts On Concepts — Dominate Florida Search',
+    metaDescription: 'GBP optimization, review velocity, citations, and hyper-local pages for Florida service businesses. Turn visibility into clients.',
+    title: 'Dominate Local Search in Florida.',
     subtitle: '2026-ready Local SEO for service businesses: GBP optimization, review velocity, citation consistency, hyper-local pages, and AI-search visibility.',
     quote: 'Make it easier for nearby customers to find and choose you.',
-    serviceDescription: 'Local SEO services including Google Business Profile optimization, citation building, review management, and hyper-local content for businesses in Pace, Florida.',
+    serviceDescription: 'Local SEO services including Google Business Profile optimization, citation building, review management, and hyper-local content for businesses in Florida.',
     price: '997',
     heroImage: '/pace-fl-concepts-on-concepts-local-service-growth-01.jpg',
     sections: [
@@ -389,7 +413,7 @@ export const services: ServiceData[] = [
         title: 'Entity + Citation Consistency',
         bullets: [
           'NAP consistency across Google, Apple, Bing, Yelp, and niche directories',
-          'Citation cleanup and expansion for Pace, Pensacola, Milton, and nearby zones',
+          'Citation cleanup and expansion for Florida, Pensacola, Milton, and nearby zones',
           'Schema support planning for LocalBusiness, Service, and AreaServed',
           'Stronger entity signals for map-pack and AI-answer surface area',
         ],
@@ -397,7 +421,7 @@ export const services: ServiceData[] = [
       {
         title: 'Hyper-Local Content Strategy',
         bullets: [
-          'Location-tuned service pages for Pace and surrounding markets',
+          'Location-tuned service pages for Florida and surrounding markets',
           'Voice-query and AI-query copy for natural local search behavior',
           'Short-form local discovery strategy tied to GBP and service pages',
           'Internal linking plans that route traffic into high-intent CTAs',
@@ -420,7 +444,7 @@ export const services: ServiceData[] = [
     ],
     faqs: [
       { q: 'How fast can we see movement in local search?', a: 'Most businesses start seeing stronger map visibility and query coverage in the first 30-60 days with consistent execution.' },
-      { q: 'Do you only optimize for Pace, FL?', a: 'Pace is the anchor, but we can build radius coverage for nearby cities and ZIP clusters.' },
+      { q: 'Do you only optimize for Florida?', a: 'Florida is the anchor, but we can build radius coverage for nearby cities and ZIP clusters.' },
       { q: 'Can this be bundled with business builds or monthly management?', a: 'Yes. Local SEO can be packaged into new builds or ongoing growth support.' },
     ],
   },
@@ -432,7 +456,7 @@ export const services: ServiceData[] = [
     title: 'Make Your Business Run Smooth — Without You.',
     subtitle: 'We design practical systems for CRM, booking, workflows, automations, and custom dashboards so execution stays predictable.',
     quote: 'Less scrambling, fewer dropped tasks, and clearer visibility across your pipeline.',
-    serviceDescription: 'Operations setup including CRM configuration, booking systems, workflow automation, and custom dashboards for businesses in Pace, Florida.',
+    serviceDescription: 'Operations setup including CRM configuration, booking systems, workflow automation, and custom dashboards for businesses in Florida.',
     heroImage: '/pace-fl-concepts-on-concepts-website-dashboard-02.jpeg',
     sections: [
       {
@@ -475,6 +499,106 @@ export const services: ServiceData[] = [
     ],
   },
   {
+    slug: 'ai-builds',
+    current: 'AI Assistants & Automation',
+    metaTitle: 'AI Builds | Concepts On Concepts — Useful AI for Real Work',
+    metaDescription: 'Custom AI assistants and workflow automation grounded in your business knowledge, tools, and approval rules.',
+    title: 'AI That Knows Your Business—and Gets Work Done.',
+    subtitle: 'Build practical assistants and automations around your knowledge, tools, and real workflows, with clear limits and human review where it matters.',
+    quote: 'Useful AI starts with a real job to do and a clear way to check its work.',
+    serviceDescription: 'Custom AI assistants, knowledge search, model integrations, and workflow automation designed around a business’s tools, data, permissions, and review requirements.',
+    heroImage: '/ai-dashboard-visualization.png',
+    sections: [
+      {
+        title: 'Business-Aware Assistants',
+        bullets: [
+          'Knowledge search across approved documents and reference material',
+          'Task-specific assistants for support, research, operations, or sales prep',
+          'Source-aware responses with clear fallbacks when information is missing',
+          'Access rules that keep internal and customer-facing work separate',
+        ],
+      },
+      {
+        title: 'AI Inside Your Workflow',
+        bullets: [
+          'Connect AI steps to the tools and systems your team already uses',
+          'Automate repetitive drafting, classification, and information handoffs',
+          'Keep approvals in the loop for consequential actions',
+          'Log outputs and failures so workflows can be reviewed and improved',
+        ],
+      },
+      {
+        title: 'Tested, Shipped, and Handed Over',
+        bullets: [
+          'Define success cases and edge cases before choosing a model',
+          'Test answer quality, permissions, and failure handling',
+          'Document operating costs, limits, and ownership',
+          'Give your team a practical handoff and iteration plan',
+        ],
+      },
+    ],
+    related: [
+      { href: '/services/data-systems', label: 'Data Systems & Analytics' },
+      { href: '/services/operations', label: 'Operations & Custom Tools' },
+      { href: '/services/websites', label: 'Website & Digital Presence' },
+    ],
+    faqs: [
+      { q: 'Can an assistant use our internal documents?', a: 'Yes. We can build retrieval over approved sources and define who can access which information.' },
+      { q: 'Will AI take actions without review?', a: 'That depends on the workflow. We agree on approval points and permissions before anything is connected.' },
+      { q: 'Do we need a custom model?', a: 'Usually not. We start with the simplest model and retrieval setup that meets the use case.' },
+    ],
+  },
+  {
+    slug: 'data-systems',
+    current: 'Data Systems & Analytics',
+    metaTitle: 'Data Systems | Concepts On Concepts — Clear, Useful Reporting',
+    metaDescription: 'Connect business data, build reliable pipelines, and create dashboards that answer the questions your team acts on.',
+    title: 'Turn Scattered Data Into Clear Decisions.',
+    subtitle: 'Bring your business information together with dependable integrations, useful reporting, and dashboards built around the decisions you need to make.',
+    quote: 'A dashboard is only useful when the numbers are trusted and the next step is clear.',
+    serviceDescription: 'Business data systems including source integrations, data modeling, automated pipelines, metric definitions, and analytics dashboards for operational and growth decisions.',
+    heroImage: '/property-management-dashboard.png',
+    sections: [
+      {
+        title: 'A Reliable Data Foundation',
+        bullets: [
+          'Map the systems and spreadsheets your business depends on',
+          'Define consistent records, identifiers, and metric meanings',
+          'Clean up duplicates and gaps that undermine reporting',
+          'Set access and retention rules appropriate to the data',
+        ],
+      },
+      {
+        title: 'Connected, Repeatable Pipelines',
+        bullets: [
+          'Integrate approved sources through APIs, exports, or scheduled syncs',
+          'Automate repeatable data preparation and validation',
+          'Track freshness and surface failed updates',
+          'Document how information moves from source to report',
+        ],
+      },
+      {
+        title: 'Dashboards That Answer Real Questions',
+        bullets: [
+          'Build views for revenue, leads, delivery, operations, or retention',
+          'Show trends and exceptions instead of decorative vanity metrics',
+          'Make reports readable across desktop and mobile',
+          'Give owners and teams a shared, explainable source of truth',
+        ],
+      },
+    ],
+    related: [
+      { href: '/services/ai-builds', label: 'AI Assistants & Automation' },
+      { href: '/services/operations', label: 'Operations & Custom Tools' },
+      { href: '/services/growth', label: 'Ongoing Growth & Management' },
+    ],
+    faqs: [
+      { q: 'Can you connect the tools we already use?', a: 'Yes. We assess available integrations and choose a dependable path for each source.' },
+      { q: 'Can you replace our accounting or CRM system?', a: 'We usually connect and improve reporting around existing systems first; replacement is only considered when it solves a clear problem.' },
+      { q: 'How do you make sure reports are accurate?', a: 'We define each metric, validate it against source records, and add freshness and failure checks to the pipeline.' },
+    ],
+  },
+  {
     slug: 'growth',
     current: 'Ongoing Growth & Management',
     metaTitle: 'Growth & Management | Concepts On Concepts — Post-Launch Support',
@@ -482,7 +606,7 @@ export const services: ServiceData[] = [
     title: "We Don't Disappear After Launch.",
     subtitle: 'Monthly support keeps your momentum alive with optimization, reporting, and strategic expansion planning.',
     quote: 'Launch is the start line. We stay in the work to compound results.',
-    serviceDescription: 'Ongoing monthly business growth support including performance optimization, reporting, strategic planning, and marketing management in Pace, Florida.',
+    serviceDescription: 'Ongoing monthly business growth support including performance optimization, reporting, strategic planning, and marketing management in Florida.',
     price: '1997',
     heroImage: '/pace-fl-concepts-on-concepts-content-production-01.jpeg',
     sections: [

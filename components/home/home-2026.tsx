@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowDown, ArrowRight, Sparkles } from 'lucide-react';
 import { services } from '@/lib/services';
+import { BusinessPackages } from '@/components/business-packages';
 
 const steps = [
   { number: '01', title: 'Get clear', body: 'Tell us what you are building, fixing, or trying to get off your plate.' },
@@ -13,28 +14,28 @@ export function Home2026() {
   return (
     <div className="bg-[#ffffff] text-[#1a1a1a]">
       <section className="relative isolate min-h-[88svh] overflow-hidden bg-[#191817] text-white">
-        <Image src="/concepts-on-concepts-brand-hero-pace-fl.jpg" alt="Concepts On Concepts at work in Pace, Florida" fill priority sizes="100vw" className="object-cover object-center opacity-55" />
+        <Image src="/concepts-on-concepts-brand-hero-pace-fl.jpg" alt="Concepts On Concepts at work in Florida" fill priority sizes="100vw" className="object-cover object-top opacity-55" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#151311]/95 via-[#151311]/75 to-[#151311]/25" />
-        <div className="relative mx-auto flex min-h-[88svh] max-w-7xl flex-col justify-center px-6 pb-16 pt-28">
+        <div className="relative mx-auto flex min-h-[88svh] max-w-7xl -translate-y-12 flex-col justify-center px-6 pb-16 pt-28 md:-translate-y-20">
           <p className="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-white/25 bg-black/20 px-4 py-2 text-xs font-bold uppercase tracking-[.2em] text-white/85">
-            <Sparkles className="h-4 w-4 text-[#e3bd54]" /> Pace, Florida · Working everywhere
+            <Sparkles className="h-4 w-4 text-[#e3bd54]" /> Working everywhere
           </p>
           <h1 className="max-w-5xl text-5xl font-black uppercase leading-[.88] tracking-[-.06em] sm:text-7xl lg:text-[6.6rem]">
             Build the thing.<br /><span className="text-[#f22f46]">Make it work.</span>
           </h1>
           <p className="mt-8 max-w-xl text-lg leading-relaxed text-white/80 md:text-2xl">
-            Brand. Build. Systems. The moving parts, working together.
+            Brand. AI. Data. Systems. The moving parts, working together.
           </p>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <Link href="/book" className="inline-flex items-center justify-center gap-3 rounded-full bg-[#f22f46] px-7 py-4 font-bold text-white transition hover:bg-[#db2038]">
               Tell us what you need <ArrowRight className="h-5 w-5" />
             </Link>
             <Link href="/services" className="inline-flex items-center justify-center gap-3 rounded-full border border-white/50 bg-white/5 px-7 py-4 font-bold text-white transition hover:bg-white/15">
-              Explore every service <ArrowDown className="h-5 w-5" />
+              See how we can help <ArrowDown className="h-5 w-5" />
             </Link>
           </div>
-          <div className="mt-14 flex flex-wrap gap-x-8 gap-y-3 text-sm font-semibold text-white/70">
-            <span>Brand + web</span><span>Business systems</span><span>Marketing</span><span>Local execution</span>
+          <div className="mt-14 flex flex-wrap gap-x-8 gap-y-3 text-sm font-semibold text-white/95 [text-shadow:0_1px_8px_rgba(0,0,0,0.8)]">
+            <span>Brand + web</span><span>Business systems</span><span>Marketing</span>
           </div>
         </div>
         <div className="absolute bottom-0 right-0 hidden w-[36%] max-w-[520px] border-l border-t border-white/15 bg-[#ffffff] p-8 text-[#1a1a1a] lg:block">
@@ -101,6 +102,8 @@ export function Home2026() {
           </div>
         </div>
       </section>
+
+      <BusinessPackages />
 
       <section className="bg-[#191817] px-6 py-20 text-white md:py-28" id="services">
         <div className="mx-auto max-w-7xl">

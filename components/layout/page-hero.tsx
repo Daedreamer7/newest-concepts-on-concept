@@ -26,16 +26,16 @@ export function PageHero({
       <div className="absolute inset-0 z-0">
         <Image
           src="/concepts-on-concepts-brand-hero-pace-fl.jpg"
-          alt="Concepts On Concepts business building services in Pace Florida"
+          alt="Concepts On Concepts business building services in Florida"
           fill
           sizes="100vw"
-          className="object-cover object-center"
+          className="object-cover object-top"
           priority
         />
         <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/45 to-black/25" />
       </div>
 
-      <div className="container mx-auto w-full px-6 text-left z-10">
+      <div className="container mx-auto w-full -translate-y-20 px-6 text-left z-10 md:-translate-y-32">
         {label && (
           <motion.p
             className="mb-4 text-sm font-bold uppercase tracking-widest text-white/80"

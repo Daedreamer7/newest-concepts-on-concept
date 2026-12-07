@@ -1,11 +1,12 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { PageHero } from '@/components/layout/page-hero';
+import { businessPackages } from '@/lib/packages';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://conceptsonconcepts.net/faq" },
   title: 'FAQ — Straight Answers',
-  description: 'Everything you need to know about working with Concepts On Concepts — pricing, process, timelines, and local services in Pace, FL.',
+  description: 'Everything you need to know about working with Concepts On Concepts — pricing, process, timelines, and local services in Florida.',
 };
 
 const faqSections = [
@@ -21,6 +22,9 @@ const faqSections = [
   {
     category: 'Services & Pricing',
     questions: [
+      { q: 'Which Business Solutions package should I start with?', a: businessPackages.map((pkg) => `${pkg.name}: ${pkg.tagline} ${pkg.price}. ${pkg.priceNote}.`).join(' ') + ' Each higher tier includes the previous package. We confirm scope and pricing before work begins.' },
+      { q: 'Are monthly support and software included in the setup fee?', a: 'Monthly support is optional and priced separately from initial setup. Software subscriptions and third-party costs are also separate and disclosed in your scope. Business Accelerator includes 30-day implementation support; Business OS includes 60-day implementation support.' },
+      { q: 'Is AI development included in the business packages?', a: 'Dataset development, model training, fine-tuning, custom AI knowledge systems, and AI deployment are offered through Concepts AI Lab. These projects are custom-scoped and quoted separately.' },
       { q: 'How much does a full business build cost?', a: 'Every build is custom-quoted after your discovery call. Pricing depends on scope — brand only vs. full stack. We are transparent about costs before you commit.' },
       { q: 'What does "Hire Me For The Day" include?', a: 'A flat daily rate gets you one full focused day of execution: admin, VA tasks, content batching, light cleaning, setup work, or research. Whatever moves the needle most.' },
       { q: 'Do you offer payment plans?', a: 'Yes. We can structure milestone-based payments for larger builds so you are not paying everything upfront.' },
@@ -39,8 +43,8 @@ const faqSections = [
   {
     category: 'Local & Logistics',
     questions: [
-      { q: 'Do you only work in Pace, FL?', a: 'Pace is our home base, but we serve clients across Northwest Florida and remotely nationwide. Cleaning and in-person services are Pace/Pensacola area.' },
-      { q: 'Can you clean my office?', a: 'Yes. We offer professional commercial cleaning — deep cleans, recurring maintenance, post-construction, and move-in/out cleans. Pace and nearby areas.' },
+      { q: 'Do you only work in Florida?', a: 'Florida is our home base, but we serve clients across Northwest Florida and remotely nationwide. Cleaning and in-person services are Northwest Florida area.' },
+      { q: 'Can you clean my office?', a: 'Yes. We offer professional commercial cleaning — deep cleans, recurring maintenance, post-construction, and move-in/out cleans. Florida and nearby areas.' },
       { q: 'Do you meet in person?', a: 'For local clients, absolutely. We can meet at your location, a coffee shop, or our workspace. Remote clients get the same level of attention via Zoom.' },
     ],
   },

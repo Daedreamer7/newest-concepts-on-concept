@@ -107,7 +107,7 @@ export function ServicePageTemplate({
       <section className="mx-auto mt-10 w-full max-w-7xl px-6">
         <h2 className="text-2xl font-black text-[#f22f46]">Local Project Visuals</h2>
         <p className="mt-2 text-sm text-rose-900/80">
-          SEO-ready image assets with location-rich metadata for Pace, FL and surrounding markets.
+          SEO-ready image assets with location-rich metadata for Florida and surrounding markets.
         </p>
         <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {galleryImages.map((image) => (

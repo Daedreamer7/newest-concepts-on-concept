@@ -8,8 +8,8 @@ import { VideoCard } from '@/components/ui/video-card';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://conceptsonconcepts.net/about" },
-  title: 'About — Pace, FL Business Partner',
-  description: 'Meet the team behind Concepts On Concepts. Based in Pace, FL — we build businesses, execute daily operations, and never ghost.',
+  title: 'About — Florida Business Partner',
+  description: 'Meet the team behind Concepts On Concepts. Based in Florida — we build businesses, execute daily operations, and never ghost.',
 };
 
 export default function AboutPage() {
@@ -19,7 +19,6 @@ export default function AboutPage() {
       <PageHero
         label="About Us"
         title="Not Another Agency. A Business Partner."
-        subtitle="Based in Pace, FL. Built for people who are done waiting and ready to own something real."
       />
 
       {/* Founder */}
@@ -41,14 +40,11 @@ export default function AboutPage() {
                 Concepts On Concepts was born out of frustration with agencies that ghost, freelancers who flake, and systems that never get finished. Our founder wanted something different — a team that builds AND executes.
               </p>
               <p className="mt-4 text-lg leading-relaxed text-[#1a1a1a]/80">
-                From full business builds to flat-rate days of VA power, cleaning, and content — we do the work. Based in Pace, FL, our growing team serves founders and small businesses locally and beyond.
+                From full business builds to flat-rate days of VA power, cleaning, and content — we do the work. Based in Florida, our growing team serves founders and small businesses locally and beyond.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link href="/services" className="btn-lift ripple inline-block rounded-full bg-[#f22f46] px-8 py-4 font-bold text-white">
                   See What We Build
-                </Link>
-                <Link href="/team" className="btn-lift inline-block rounded-full border-2 border-[#f22f46] px-8 py-4 font-bold text-[#f22f46] hover:bg-[#f22f46] hover:text-white transition-all">
-                  Meet the Team
                 </Link>
               </div>
             </div>
@@ -85,7 +81,7 @@ export default function AboutPage() {
             {[
               { Icon: Zap, title: 'We build and execute', desc: 'VA + cleaning included' },
               { Icon: Shield, title: 'Bold systems', desc: 'That run themselves' },
-              { Icon: MapPin, title: 'Local in Pace, FL', desc: 'Tools that scale anywhere' },
+              { Icon: MapPin, title: 'Local in Florida', desc: 'Tools that scale anywhere' },
               { Icon: Heart, title: 'No ghosting guaranteed', desc: 'We stick around' },
               { Icon: Users, title: 'A dedicated team', desc: 'Not a revolving door of freelancers' },
             ].map((item) => (

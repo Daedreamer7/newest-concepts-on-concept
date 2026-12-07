@@ -84,8 +84,8 @@ export default async function BlogPostPage({ params }: Props) {
       <JsonLd data={articleJsonLd} />
 
       {/* Hero */}
-      <section className="relative overflow-hidden pt-28 pb-16" style={{ backgroundImage: "linear-gradient(90deg, rgba(12,12,12,.88), rgba(12,12,12,.48)), url('/concepts-on-concepts-brand-hero-pace-fl.jpg')", backgroundPosition: 'center 38%', backgroundSize: 'cover' }}>
-        <div className="mx-auto max-w-4xl px-6">
+      <section className="relative overflow-hidden pt-28 pb-16" style={{ backgroundImage: "linear-gradient(90deg, rgba(12,12,12,.88), rgba(12,12,12,.48)), url('/concepts-on-concepts-brand-hero-pace-fl.jpg')", backgroundPosition: 'center top', backgroundSize: 'cover' }}>
+        <div className="mx-auto max-w-4xl -translate-y-8 px-6 md:-translate-y-14">
           <Link
             href="/blog"
             className="mb-6 inline-flex items-center gap-2 text-sm font-medium text-white/70 hover:text-white transition"

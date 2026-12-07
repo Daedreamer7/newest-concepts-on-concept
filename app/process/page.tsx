@@ -6,7 +6,7 @@ import { PageSection, SectionHeading } from '@/components/layout/page-section';
 export const metadata: Metadata = {
   alternates: { canonical: "https://conceptsonconcepts.net/process" },
   title: 'Our Process — From Call to Launch',
-  description: 'Five clear steps from discovery call to full launch. No ghosting, no mystery timelines — real momentum for Pace, FL businesses and beyond.',
+  description: 'Five clear steps from discovery call to full launch. No ghosting, no mystery timelines — real momentum for Florida businesses and beyond.',
 };
 
 export default function ProcessPage() {

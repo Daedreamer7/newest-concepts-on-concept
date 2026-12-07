@@ -1,5 +1,7 @@
 import Link from 'next/link';
 import { EmailDraftForm } from '@/components/email-draft-form';
+import { ServiceInquiryOptions } from '@/components/service-inquiry-options';
+import { getInquirySelection } from '@/lib/service-inquiries';
 import type { Metadata } from 'next';
 import { ArrowRight, CalendarDays, Check, Clock3, Mail } from 'lucide-react';
 
@@ -9,17 +11,12 @@ export const metadata: Metadata = {
   description: 'Tell us what you are working on and request a discovery call. We confirm timing personally by email.',
 };
 
-const choices = [
-  'Business build', 'Service-based launch kit', 'Branding and brand kit', 'Website and digital presence',
-  'Marketing systems', 'Local SEO', 'Assistant and execution support', 'Operations and custom tools',
-  'Ongoing growth support', 'Focused workday ($497)', 'Not sure yet',
-];
-
-export default function BookPage() {
+export default async function BookPage({ searchParams }: { searchParams: Promise<{ service?: string | string[] }> }) {
+  const selectedService = getInquirySelection((await searchParams).service);
   return (
     <div className="bg-[#ffffff] text-[#1a1a1a]">
-      <section className="relative isolate overflow-hidden bg-[#191817] px-6 pb-14 pt-32 text-white md:pb-20" style={{ backgroundImage: "linear-gradient(90deg, rgba(12,12,12,.88), rgba(12,12,12,.48)), url('/concepts-on-concepts-brand-hero-pace-fl.jpg')", backgroundPosition: 'center 38%', backgroundSize: 'cover' }}>
-        <div className="mx-auto max-w-7xl">
+      <section className="relative isolate overflow-hidden bg-[#191817] px-6 pb-14 pt-32 text-white md:pb-20" style={{ backgroundImage: "linear-gradient(90deg, rgba(12,12,12,.88), rgba(12,12,12,.48)), url('/concepts-on-concepts-brand-hero-pace-fl.jpg')", backgroundPosition: 'center top', backgroundSize: 'cover' }}>
+        <div className="mx-auto max-w-7xl -translate-y-10 md:-translate-y-16">
           <p className="text-xs font-bold uppercase tracking-[.22em] text-[#e3bd54]">Start with the real version</p>
           <h1 className="mt-5 max-w-5xl text-5xl font-black uppercase leading-[.9] tracking-[-.05em] md:text-7xl">Tell us what needs<br /><span className="text-[#f22f46]">to happen next.</span></h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/70">Share a little context and a good time to talk. We’ll review your note and reply by email to confirm a time and next steps.</p>
@@ -37,7 +34,7 @@ export default function BookPage() {
             <label className="text-sm font-bold">Last name *<input required name="lastName" autoComplete="family-name" className="mt-2 w-full rounded-xl border border-black/15 px-4 py-3 font-normal outline-none focus:border-[#f22f46]" placeholder="Your last name" /></label>
             <label className="text-sm font-bold">Email *<input required type="email" name="email" autoComplete="email" className="mt-2 w-full rounded-xl border border-black/15 px-4 py-3 font-normal outline-none focus:border-[#f22f46]" placeholder="you@example.com" /></label>
             <label className="text-sm font-bold">Phone<input type="tel" name="phone" autoComplete="tel" className="mt-2 w-full rounded-xl border border-black/15 px-4 py-3 font-normal outline-none focus:border-[#f22f46]" placeholder="Optional" /></label>
-            <label className="text-sm font-bold sm:col-span-2">What kind of help are you looking for? *<select required name="service" defaultValue="" className="mt-2 w-full rounded-xl border border-black/15 bg-white px-4 py-3 font-normal outline-none focus:border-[#f22f46]"><option value="" disabled>Select a service</option>{choices.map((choice) => <option key={choice}>{choice}</option>)}</select></label>
+            <label className="text-sm font-bold sm:col-span-2">What kind of help are you looking for? *<select required name="service" key={selectedService} defaultValue={selectedService} className="mt-2 w-full rounded-xl border border-black/15 bg-white px-4 py-3 font-normal outline-none focus:border-[#f22f46]"><option value="" disabled>Select a service</option><ServiceInquiryOptions /></select></label>
             <label className="text-sm font-bold">Preferred date<input type="date" name="preferredDate" className="mt-2 w-full rounded-xl border border-black/15 px-4 py-3 font-normal outline-none focus:border-[#f22f46]" /></label>
             <label className="text-sm font-bold">Preferred time and time zone<input name="preferredTime" className="mt-2 w-full rounded-xl border border-black/15 px-4 py-3 font-normal outline-none focus:border-[#f22f46]" placeholder="Afternoon, Central Time" /></label>
             <label className="text-sm font-bold sm:col-span-2">A little about the project<textarea required name="message" rows={5} className="mt-2 w-full rounded-xl border border-black/15 px-4 py-3 font-normal outline-none focus:border-[#f22f46]" placeholder="What are you trying to build, improve, or get off your plate?" /></label>
