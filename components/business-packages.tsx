@@ -2,13 +2,19 @@ import Link from 'next/link';
 import { ArrowRight, Check } from 'lucide-react';
 import { businessPackages, monthlySupport } from '@/lib/packages';
 
-export function BusinessPackages({ detailed = false }: { detailed?: boolean }) {
+const defaultCopy = {
+  eyebrow: 'Concepts On Concepts · Business Solutions',
+  title: 'Business solutions that move businesses forward.',
+  intro: 'Establish. Organize. Grow. Scale. Start with the package that fits your business today and build on it as your needs change.',
+};
+
+export function BusinessPackages({ detailed = false, copy = defaultCopy }: { detailed?: boolean; copy?: { eyebrow: string; title: string; intro: string } }) {
   return (
     <section id="business-packages" aria-labelledby="packages-heading" className="scroll-mt-24 bg-[#f3f4f6] px-6 py-16 text-[#1a1a1a] md:py-20">
       <div className="mx-auto max-w-7xl">
-        <p className="text-xs font-bold uppercase tracking-[.22em] text-[#f22f46]">Concepts On Concepts · Business Solutions</p>
-        <h2 id="packages-heading" className="mt-4 max-w-3xl text-3xl font-black leading-tight tracking-tight md:text-5xl">Business solutions that move businesses forward.</h2>
-        <p className="mt-5 max-w-2xl leading-relaxed text-black/70">Establish. Organize. Grow. Scale. Start with the package that fits your business today and build on it as your needs change.</p>
+        <p className="text-xs font-bold uppercase tracking-[.22em] text-[#f22f46]">{copy.eyebrow}</p>
+        <h2 id="packages-heading" className="mt-4 max-w-3xl text-3xl font-black leading-tight tracking-tight md:text-5xl">{copy.title}</h2>
+        <p className="mt-5 max-w-2xl leading-relaxed text-black/70">{copy.intro}</p>
         <div className="mt-9 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
           {businessPackages.map((pkg) => (
             <article id={pkg.slug} key={pkg.slug} className={`flex scroll-mt-24 flex-col rounded-3xl border p-6 ${pkg.slug === 'business-os' ? 'border-[#191817] bg-[#191817] text-white' : 'border-black/10 bg-white'}`}>
@@ -26,7 +32,7 @@ export function BusinessPackages({ detailed = false }: { detailed?: boolean }) {
                 <p className="mb-6 mt-6 border-t border-current/15 pt-5 text-sm leading-relaxed opacity-80"><strong>The outcome:</strong> {pkg.outcome}</p>
               </>}
               <Link href={detailed ? `/book?service=${pkg.slug}` : `/pricing#${pkg.slug}`} className="mt-auto pt-7 text-sm font-bold">
-                <span className={`inline-flex w-full items-center justify-center gap-2 rounded-full px-4 py-3 ${pkg.slug === 'business-os' ? 'bg-white text-[#191817]' : 'bg-[#f22f46] text-white'}`}>{detailed ? `Discuss ${pkg.name}` : 'See what’s included'}<ArrowRight aria-hidden="true" className="h-4 w-4 shrink-0" /></span>
+                <span className={`inline-flex w-full items-center justify-center gap-2 rounded-full px-4 py-3 ${pkg.slug === 'business-os' ? 'bg-white text-[#191817]' : 'bg-[#f22f46] text-white'}`}>{detailed ? `Build with Us: ${pkg.name}` : 'See what’s included'}<ArrowRight aria-hidden="true" className="h-4 w-4 shrink-0" /></span>
               </Link>
             </article>
           ))}
@@ -48,7 +54,7 @@ export function MonthlySupport() {
           {monthlySupport.map((support) => <li key={support.slug} className="flex flex-col rounded-2xl border border-black/10 p-5">
             <h3 className="font-bold">{support.name}</h3>
             <p className="mt-4 text-3xl font-black">{support.price}<span className="text-sm font-normal text-black/65"> / month</span></p>
-            <Link href={`/book?service=${support.slug}`} className="mt-auto pt-5 text-sm font-bold text-[#f22f46]">Discuss {support.name.toLowerCase()} <ArrowRight aria-hidden="true" className="inline h-4 w-4" /></Link>
+            <Link href={`/book?service=${support.slug}`} className="mt-auto pt-5 text-sm font-bold text-[#f22f46]">Build with Us: {support.name.toLowerCase()} <ArrowRight aria-hidden="true" className="inline h-4 w-4" /></Link>
           </li>)}
         </ul>
         <p className="mt-5 text-sm leading-relaxed text-black/65">Proposed monthly prices. Software subscriptions and third-party costs are quoted separately.</p>

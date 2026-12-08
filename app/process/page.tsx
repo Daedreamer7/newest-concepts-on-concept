@@ -74,8 +74,8 @@ export default function ProcessPage() {
           <h2 className="headline-font text-3xl font-black text-white md:text-5xl">Step 1 Starts Here</h2>
           <p className="mt-4 text-lg text-white/80">Free discovery call. Zero pressure. Real clarity.</p>
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-            <Link href="/book" className="btn-lift ripple rounded-full bg-white px-8 py-4 font-bold text-[#f22f46]">Book Free Discovery Call</Link>
-            <Link href="/services/assistant-services" className="btn-lift rounded-full border-2 border-white px-8 py-4 font-bold text-white hover:bg-white hover:text-[#f22f46]">Hire Us For The Day</Link>
+            <Link href="/book" className="btn-lift ripple rounded-full bg-white px-8 py-4 font-bold text-[#f22f46]">Book a Consultation</Link>
+            <Link href="/services/assistant-services" className="btn-lift rounded-full border-2 border-white px-8 py-4 font-bold text-white hover:bg-white hover:text-[#f22f46]">Build with Us</Link>
           </div>
         </div>
       </section>

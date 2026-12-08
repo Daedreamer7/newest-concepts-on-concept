@@ -93,7 +93,7 @@ export function GlobalHeader() {
               href="/book"
               className="inline-flex items-center gap-2 rounded-full bg-brand px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-brand/25 transition hover:opacity-90"
             >
-              Start a Project
+              Start a Concept
               <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>
@@ -151,7 +151,7 @@ export function GlobalHeader() {
               onClick={() => setOpen(false)}
               className="flex items-center justify-center gap-2 rounded-xl bg-brand px-4 py-3 text-sm font-bold text-white transition hover:opacity-90"
             >
-              Start a Project
+              Start a Concept
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>

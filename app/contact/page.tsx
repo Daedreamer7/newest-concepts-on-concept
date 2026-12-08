@@ -22,7 +22,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
         <aside className="space-y-4">
           <a href="mailto:hello@conceptsonconcepts.net" className="flex gap-4 rounded-2xl bg-white p-5 ring-1 ring-black/5"><Mail className="h-5 w-5 text-[#f22f46]" /><span><b className="block">Email</b><span className="mt-1 block text-sm text-[#1a1a1a]/65">hello@conceptsonconcepts.net</span></span></a>
           <div className="flex gap-4 rounded-2xl bg-[#f3f4f6] p-5"><MapPin className="h-5 w-5 text-[#f22f46]" /><span><b className="block">Based in Florida</b><span className="mt-1 block text-sm text-[#1a1a1a]/65">Local work and remote projects.</span></span></div>
-          <Link href="/book" className="flex items-center justify-between rounded-2xl bg-[#191817] p-5 font-bold text-white">Request a discovery call <ArrowRight className="h-5 w-5" /></Link>
+          <Link href="/book" className="flex items-center justify-between rounded-2xl bg-[#191817] p-5 font-bold text-white">Book a Consultation <ArrowRight className="h-5 w-5" /></Link>
         </aside>
         <EmailDraftForm subject="Project enquiry" className="rounded-3xl bg-white p-6 shadow-lg ring-1 ring-black/5 md:p-9">
           <h2 className="text-2xl font-black">Send a project note</h2><p className="mt-2 text-sm text-[#1a1a1a]/60">Your email app will open with your message addressed to us.</p>

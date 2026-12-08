@@ -101,7 +101,7 @@ export default function MarketingLocalSeoPage() {
             <Link href="/about" className="hover:text-red-500 transition">About</Link>
           </div>
           <Link href="/signup" className="btn-lift px-6 py-2 rounded-full text-white ripple" style={{ backgroundColor: 'var(--red)' }}>
-            Book Call
+            Book a Consultation
           </Link>
         </nav>
       </header>
@@ -323,7 +323,7 @@ export default function MarketingLocalSeoPage() {
                 </li>
               </ul>
               <Link href="/signup" className="btn-lift w-full px-6 py-3 rounded-full text-white font-semibold ripple text-center" style={{ backgroundColor: 'var(--red)' }}>
-                Get Started
+                Start a Concept
               </Link>
             </div>
             
@@ -361,7 +361,7 @@ export default function MarketingLocalSeoPage() {
                 </li>
               </ul>
               <Link href="/signup" className="btn-lift w-full px-6 py-3 rounded-full font-semibold ripple text-center" style={{ backgroundColor: 'var(--gold)', color: 'var(--dark)' }}>
-                Get Started
+                Start a Concept
               </Link>
             </div>
           </div>
@@ -381,10 +381,10 @@ export default function MarketingLocalSeoPage() {
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center fade-in">
             <Link href="/signup" className="btn-lift px-8 py-4 rounded-full text-lg font-semibold text-white ripple" style={{ backgroundColor: 'var(--red)' }}>
-              Book Free SEO Audit
+              Book a Consultation
             </Link>
             <Link href="/signup" className="btn-lift px-8 py-4 rounded-full text-lg font-semibold" style={{ backgroundColor: 'var(--gold)', color: 'var(--dark)' }}>
-              Start Local SEO
+              Start a Concept
             </Link>
           </div>
         </div>

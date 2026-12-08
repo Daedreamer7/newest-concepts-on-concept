@@ -16,6 +16,7 @@ const footerColumns = [
       { href: '/process', label: 'Our Process' },
       { href: '/results', label: 'Results' },
       { href: '/portfolio', label: 'Portfolio' },
+      { href: '/perks', label: 'Perks' },
       { href: '/testimonials', label: 'Testimonials' },
       { href: '/blog', label: 'Blog' },
       { href: '/careers', label: 'Careers' },
@@ -26,7 +27,7 @@ const footerColumns = [
     links: [
       { href: '/contact', label: 'Contact Us' },
       { href: '/pricing', label: 'Pricing' },
-      { href: '/book', label: 'Book a Call' },
+      { href: '/book', label: 'Book a Consultation' },
       { href: '/faq', label: 'FAQ' },
       { href: '/local', label: 'Local (Florida)' },
       { href: '/privacy', label: 'Privacy Policy' },
@@ -92,7 +93,7 @@ export function GlobalFooter() {
             href="/book"
             className="flex shrink-0 items-center gap-2 rounded-full bg-white px-8 py-4 font-bold text-[#f22f46] shadow-lg transition hover:-translate-y-0.5 hover:shadow-xl"
           >
-            Start a Conversation
+            Start a Concept
             <ArrowRight className="h-4 w-4" />
           </Link>
         </div>

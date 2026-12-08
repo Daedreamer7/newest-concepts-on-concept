@@ -101,7 +101,7 @@ export default function MarketingAssistantServicesPage() {
             <Link href="/about" className="hover:text-red-500 transition">About</Link>
           </div>
           <Link href="/signup" className="btn-lift px-6 py-2 rounded-full text-white ripple" style={{ backgroundColor: 'var(--red)' }}>
-            Book Call
+            Book a Consultation
           </Link>
         </nav>
       </header>
@@ -145,7 +145,7 @@ export default function MarketingAssistantServicesPage() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/signup" className="btn-lift px-6 py-3 rounded-full text-white font-semibold ripple" style={{ backgroundColor: 'var(--red)' }}>
-                  Book a Day Rate
+                  Build with Us
                 </Link>
                 <Link href="/services/assistant-services" className="btn-lift px-6 py-3 rounded-full font-semibold" style={{ border: '2px solid var(--red)', color: 'var(--red)' }}>
                   View All Services
@@ -155,8 +155,8 @@ export default function MarketingAssistantServicesPage() {
             
             <div className="fade-in">
               <div className="glassmorphism p-8 rounded-3xl">
-                <h3 className="text-2xl font-bold mb-4" style={{ color: 'var(--gold)' }}>Today's Special</h3>
-                <div className="text-4xl font-black mb-2" style={{ color: 'var(--red)' }}>$497</div>
+                <h3 className="text-2xl font-bold mb-4" style={{ color: 'var(--gold)' }}>Today&apos;s Special</h3>
+                <div className="text-4xl font-black mb-2" style={{ color: 'var(--red)' }}>Flat Rate</div>
                 <p className="mb-4">Full day of execution. No limits.</p>
                 <ul className="space-y-2 mb-6">
                   <li className="flex items-center gap-2">
@@ -285,7 +285,7 @@ export default function MarketingAssistantServicesPage() {
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center fade-in">
             <Link href="/signup" className="btn-lift px-8 py-4 rounded-full text-lg font-semibold text-white ripple" style={{ backgroundColor: 'var(--red)' }}>
-              Book Your Day - $497
+              Build with Us
             </Link>
             <Link href="/signup" className="btn-lift px-8 py-4 rounded-full text-lg font-semibold" style={{ border: '2px solid var(--red)', color: 'var(--red)' }}>
               Discuss Ongoing Support

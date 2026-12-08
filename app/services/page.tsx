@@ -19,7 +19,7 @@ export default function ServicesOverviewPage() {
           <p className="text-xs font-bold uppercase tracking-[.22em] text-[#e3bd54]">Services, built around the work</p>
           <div className="mt-5 grid gap-8 md:grid-cols-[1.2fr_.8fr] md:items-end">
             <h1 className="max-w-4xl text-5xl font-black uppercase leading-[.9] tracking-[-.05em] md:text-7xl">The right help<br /><span className="text-[#f22f46]">for the next move.</span></h1>
-            <div><p className="text-lg leading-relaxed text-white/70">Build your foundation, fix the digital pieces, or get the hands-on help to keep moving. Pick a starting point; we’ll help connect the rest.</p><Link href="/book" className="mt-6 inline-flex items-center gap-2 font-bold text-white underline decoration-[#f22f46] decoration-2 underline-offset-4">Talk through your priorities <ArrowRight className="h-4 w-4" /></Link></div>
+            <div><p className="text-lg leading-relaxed text-white/70">Build your foundation, fix the digital pieces, or get the hands-on help to keep moving. Pick a starting point; we’ll help connect the rest.</p><Link href="/book" className="mt-6 inline-flex items-center gap-2 font-bold text-white underline decoration-[#f22f46] decoration-2 underline-offset-4">Book a Consultation <ArrowRight className="h-4 w-4" /></Link></div>
           </div>
         </div>
       </section>
@@ -51,8 +51,8 @@ export default function ServicesOverviewPage() {
 
       <section className="bg-[#f3f4f6] px-6 py-16">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-6 md:flex-row md:items-center">
-          <div><p className="text-xs font-bold uppercase tracking-[.2em] text-[#f22f46]">Prefer a clear starting price?</p><h2 className="mt-2 text-3xl font-black">A focused workday is $497.</h2><p className="mt-2 max-w-2xl text-[#1a1a1a]/70">We agree on the priorities and deliverables before confirming the day.</p></div>
-          <Link href="/book?service=assistant-services" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#f22f46] px-7 py-4 font-bold text-white">Request a day <ArrowRight className="h-4 w-4" /></Link>
+          <div><p className="text-xs font-bold uppercase tracking-[.2em] text-[#f22f46]">Prefer a clear starting point?</p><h2 className="mt-2 text-3xl font-black">A focused workday, scoped to your list.</h2><p className="mt-2 max-w-2xl text-[#1a1a1a]/70">We agree on the priorities and deliverables before confirming the day.</p></div>
+          <Link href="/book?service=assistant-services" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#f22f46] px-7 py-4 font-bold text-white">Build with Us <ArrowRight className="h-4 w-4" /></Link>
         </div>
       </section>
     </div>

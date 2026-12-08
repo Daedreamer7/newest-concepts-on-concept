@@ -101,7 +101,7 @@ export default function MarketingServicesPage() {
             <Link href="/about" className="hover:text-red-500 transition">About</Link>
           </div>
           <Link href="/signup" className="btn-lift px-6 py-2 rounded-full text-white ripple" style={{ backgroundColor: 'var(--red)' }}>
-            Book Call
+            Book a Consultation
           </Link>
         </nav>
       </header>
@@ -217,10 +217,10 @@ export default function MarketingServicesPage() {
           
           <div className="grid md:grid-cols-2 gap-6 fade-in">
             <Link href="/signup" className="btn-lift px-8 py-4 rounded-full text-lg font-semibold text-white ripple text-center" style={{ backgroundColor: 'var(--red)' }}>
-              Full Build Discovery Call
+              Book a Consultation
             </Link>
             <Link href="/services/assistant-services" className="btn-lift px-8 py-4 rounded-full text-lg font-semibold text-center" style={{ backgroundColor: 'var(--gold)', color: 'var(--dark)' }}>
-              Hire Me For The Day
+              Build with Us
             </Link>
           </div>
         </div>

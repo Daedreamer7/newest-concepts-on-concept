@@ -181,7 +181,7 @@ export default async function BlogPostPage({ params }: Props) {
             href="/book"
             className="btn-lift mt-6 inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 font-bold text-[#f22f46] hover:bg-white/90 transition"
           >
-            Book Free Discovery Call
+            Book a Consultation
             <ArrowRight className="h-5 w-5" />
           </Link>
         </div>

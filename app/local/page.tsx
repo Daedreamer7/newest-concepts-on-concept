@@ -27,7 +27,7 @@ export default function LocalPage() {
         subtitle="We live here. We build here. From business creation to office cleaning — real execution by real people in your community."
       >
         <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-          <Link href="/book" className="btn-lift ripple rounded-full bg-white px-8 py-4 font-bold text-[#f22f46]">Book Free Discovery Call</Link>
+          <Link href="/book" className="btn-lift ripple rounded-full bg-white px-8 py-4 font-bold text-[#f22f46]">Book a Consultation</Link>
           <Link href="/services" className="btn-lift rounded-full border-2 border-white px-8 py-4 font-bold text-white hover:bg-white hover:text-[#f22f46]">View Services</Link>
         </div>
       </PageHero>
@@ -62,7 +62,7 @@ export default function LocalPage() {
               { title: 'Websites That Convert', desc: 'Mobile-first, SEO-optimized, built for local search', href: '/services/websites' },
               { title: 'Local SEO & Maps', desc: 'GBP optimization, citations, local landing pages', href: '/services/local-seo' },
               { title: 'Marketing Systems', desc: 'Campaigns, social strategy, and lead generation', href: '/services/marketing' },
-              { title: 'Hire Us For The Day', desc: 'Flat-rate VA, cleaning, content, or admin help', href: '/services/assistant-services' },
+              { title: 'Build with Us', desc: 'Flat-rate VA, cleaning, content, or admin help', href: '/services/assistant-services' },
             ].map((service) => (
               <Link key={service.title} href={service.href} className="group rounded-2xl bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg">
                 <h3 className="headline-font text-lg font-bold text-[#f22f46] group-hover:underline">{service.title}</h3>
@@ -125,8 +125,8 @@ export default function LocalPage() {
           <h2 className="headline-font text-3xl font-black text-white md:text-5xl">Ready to Build Locally?</h2>
           <p className="mt-4 text-lg text-white/60">Let&apos;s talk about what your Florida business needs.</p>
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-            <Link href="/book" className="btn-lift ripple rounded-full bg-[#f22f46] px-8 py-4 font-bold text-white">Book Free Discovery Call</Link>
-            <Link href="/services/assistant-services" className="btn-lift rounded-full bg-[#d4af37] px-8 py-4 font-bold text-[#1a1a1a]">Hire Us For The Day</Link>
+            <Link href="/book" className="btn-lift ripple rounded-full bg-[#f22f46] px-8 py-4 font-bold text-white">Book a Consultation</Link>
+            <Link href="/services/assistant-services" className="btn-lift rounded-full bg-[#d4af37] px-8 py-4 font-bold text-[#1a1a1a]">Build with Us</Link>
           </div>
         </div>
       </section>

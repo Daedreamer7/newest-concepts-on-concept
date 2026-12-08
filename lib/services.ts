@@ -125,8 +125,7 @@ export const services: ServiceData[] = [
     subtitle: 'We roll up our sleeves so you can focus on growth. Hire us by the day, hour, or month for direct execution — VA, cleaning, content, or all three.',
     quote: 'Practical help for the work sitting on your list.',
     serviceDescription: 'Virtual assistant services, commercial cleaning, content production, and administrative execution available by the day or monthly retainer in Florida.',
-    price: '497',
-    heroImage: '/pace-fl-concepts-on-concepts-virtual-assistant-workflow-01.jpeg',
+    heroImage: '/professional-office-cleaning-service-in-action.png',
     sections: [
       {
         title: 'Hire Us For The Day',
@@ -247,7 +246,7 @@ export const services: ServiceData[] = [
     subtitle: 'Custom mobile-first builds with clear offers, strong structure, and SEO foundations baked in from launch.',
     quote: 'Your site should sell, schedule, and support operations — not sit there looking expensive.',
     serviceDescription: 'Custom mobile-first website development with SEO foundations, booking integration, and conversion optimization for businesses in Florida.',
-    heroImage: '/pace-fl-concepts-on-concepts-website-dashboard-01.jpg',
+    heroImage: '/websie-1.png',
     sections: [
       {
         title: 'Conversion-First Build',
@@ -297,7 +296,7 @@ export const services: ServiceData[] = [
     subtitle: 'We build positioning, message architecture, and campaign frameworks that drive demand without chaos.',
     quote: 'From short-form hooks to conversion paths, every move ties back to revenue.',
     serviceDescription: 'Marketing systems including positioning, messaging, campaign frameworks, content strategy, and social media management for businesses in Florida.',
-    heroImage: '/pace-fl-concepts-on-concepts-marketing-system-01.jpg',
+    heroImage: '/marketing-mgmt-ex.png',
     sections: [
       {
         title: 'Positioning + Messaging',
@@ -457,7 +456,7 @@ export const services: ServiceData[] = [
     subtitle: 'We design practical systems for CRM, booking, workflows, automations, and custom dashboards so execution stays predictable.',
     quote: 'Less scrambling, fewer dropped tasks, and clearer visibility across your pipeline.',
     serviceDescription: 'Operations setup including CRM configuration, booking systems, workflow automation, and custom dashboards for businesses in Florida.',
-    heroImage: '/pace-fl-concepts-on-concepts-website-dashboard-02.jpeg',
+    heroImage: '/proj-proposals.png',
     sections: [
       {
         title: 'Core Operations Setup',
@@ -507,7 +506,7 @@ export const services: ServiceData[] = [
     subtitle: 'Build practical assistants and automations around your knowledge, tools, and real workflows, with clear limits and human review where it matters.',
     quote: 'Useful AI starts with a real job to do and a clear way to check its work.',
     serviceDescription: 'Custom AI assistants, knowledge search, model integrations, and workflow automation designed around a business’s tools, data, permissions, and review requirements.',
-    heroImage: '/ai-dashboard-visualization.png',
+    heroImage: '/delivery-ex.png',
     sections: [
       {
         title: 'Business-Aware Assistants',
@@ -557,7 +556,7 @@ export const services: ServiceData[] = [
     subtitle: 'Bring your business information together with dependable integrations, useful reporting, and dashboards built around the decisions you need to make.',
     quote: 'A dashboard is only useful when the numbers are trusted and the next step is clear.',
     serviceDescription: 'Business data systems including source integrations, data modeling, automated pipelines, metric definitions, and analytics dashboards for operational and growth decisions.',
-    heroImage: '/property-management-dashboard.png',
+    heroImage: '/dashboard-ex.png',
     sections: [
       {
         title: 'A Reliable Data Foundation',
@@ -608,7 +607,7 @@ export const services: ServiceData[] = [
     quote: 'Launch is the start line. We stay in the work to compound results.',
     serviceDescription: 'Ongoing monthly business growth support including performance optimization, reporting, strategic planning, and marketing management in Florida.',
     price: '1997',
-    heroImage: '/pace-fl-concepts-on-concepts-content-production-01.jpeg',
+    heroImage: '/professional-photo-studio-with-lighting-equipment.jpg',
     sections: [
       {
         title: 'Monthly Growth Engine',

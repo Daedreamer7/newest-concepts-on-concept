@@ -38,7 +38,7 @@ export function ServiceHero({
         <h1 className="mt-5 max-w-5xl text-4xl font-black uppercase leading-[.94] tracking-[-.04em] text-white sm:text-5xl md:text-6xl">{title}</h1>
         <p className="mt-6 max-w-3xl text-lg leading-relaxed text-white/75 md:text-xl">{subtitle}</p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <Link href="/book" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#f22f46] px-6 py-3.5 font-bold text-white">Talk through this service <ArrowRight className="h-4 w-4" /></Link>
+          <Link href="/book" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#f22f46] px-6 py-3.5 font-bold text-white">Book a Consultation <ArrowRight className="h-4 w-4" /></Link>
           <Link href="/pricing" className="inline-flex items-center justify-center rounded-full border border-white/35 px-6 py-3.5 font-bold text-white">How pricing works</Link>
         </div>
         <TrustStrip />
@@ -65,13 +65,13 @@ export function FinalDualCta() {
           href="/book"
           className="rounded-2xl bg-[#f22f46] px-6 py-5 text-center text-base font-semibold text-white transition-transform hover:-translate-y-0.5"
         >
-          Request a Discovery Call
+          Book a Consultation
         </Link>
         <Link
           href="/services/assistant-services"
           className="rounded-2xl border border-[#f22f46]/20 bg-[#ffffff] px-6 py-5 text-center text-base font-semibold text-[#f22f46] transition-transform hover:-translate-y-0.5"
         >
-          Hire Us For The Day — $497
+          Build with Us
         </Link>
       </div>
     </section>

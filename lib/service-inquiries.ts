@@ -9,7 +9,7 @@ export const inquiryGroups = [
     label: 'Individual services',
     options: [
       ...services.map((service) => ({ slug: service.slug, name: service.current })),
-      { slug: 'focused-workday', name: 'Focused workday ($497)' },
+      { slug: 'focused-workday', name: 'Focused workday' },
       { slug: 'not-sure', name: 'Not sure yet' },
     ],
   },

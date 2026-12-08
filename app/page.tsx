@@ -2,21 +2,21 @@ import type { Metadata } from 'next';
 import { Home2026 } from '@/components/home/home-2026';
 
 export const metadata: Metadata = {
-  title: 'Build the thing. Make it work.',
+  title: 'Concepts On Concepts — Stop planning. Start printing.',
   description:
-    'Branding, websites, business systems, marketing, local SEO, and hands-on support for ambitious small businesses. Based in Florida; available remotely.',
+    'Branding, websites, AI, systems, and marketing built by a Florida crew that actually ships. You bring the vision; we bring the build muscle.',
   openGraph: {
-    title: 'Concepts On Concepts — Build, Launch & Run Your Business | Florida',
+    title: 'Concepts On Concepts — We build it. You get paid.',
     description:
-      'Branding, websites, business systems, marketing, local SEO, and hands-on support for ambitious small businesses.',
+      'Branding, websites, business systems, AI, marketing, and hands-on execution for ambitious small businesses.',
     url: 'https://conceptsonconcepts.net',
     images: ['/concepts-on-concepts-social-card.jpg'],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Concepts On Concepts — Build the thing. Make it work.',
+    title: 'Concepts On Concepts — Stop planning. Start printing.',
     description:
-      'Practical business builds, digital systems, marketing, and execution support.',
+      'Business builds, digital systems, AI, marketing, and execution support — shipped, not promised.',
     images: ['/concepts-on-concepts-social-card.jpg'],
   },
   alternates: {

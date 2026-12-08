@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import { WebsiteShowcase, WebsiteProcess } from '../_components/website-showcase';
 import { getServiceBySlug, getAllServiceSlugs } from '@/lib/services';
 import { JsonLd, serviceSchema, breadcrumbSchema } from '@/lib/schema';
 import {
@@ -59,6 +60,7 @@ export default async function ServicePage({ params }: Props) {
         ])}
       />
 
+      {slug === 'websites' ? <WebsiteShowcase /> : <>
       <ServiceHero
         current={service.current}
         title={service.title}
@@ -71,6 +73,8 @@ export default async function ServicePage({ params }: Props) {
           {service.quote}
         </p>
       </section>
+
+      </>}
 
       <section className="mx-auto mt-12 w-full max-w-7xl px-6">
         <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
@@ -93,6 +97,7 @@ export default async function ServicePage({ params }: Props) {
         </div>
       </section>
 
+      {slug === 'websites' && <WebsiteProcess />}
       <RelatedServices links={service.related} />
       <FaqAccordion items={service.faqs} />
       <FinalDualCta />

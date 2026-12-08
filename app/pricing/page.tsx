@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 const options = [
-  { number: '01', name: 'Focused Workday', price: '$497', cadence: 'per day', summary: 'A single day of agreed, focused execution.', items: ['Up to 8 working hours', 'Priorities confirmed before the day', 'Progress check-in and handoff', 'Admin, research, content batching, setup, or outreach prep'], href: '/book?service=assistant-services', cta: 'Request a workday', featured: true },
+  { number: '01', name: 'Focused Workday', price: 'Scoped', cadence: 'per day', summary: 'A single day of agreed, focused execution.', items: ['Up to 8 working hours', 'Priorities confirmed before the day', 'Progress check-in and handoff', 'Admin, research, content batching, setup, or outreach prep'], href: '/book?service=assistant-services', cta: 'Request a workday', featured: true },
   { number: '02', name: 'Business Build', price: 'From $9,997', cadence: 'project', summary: 'A scoped path from idea or scattered pieces to a working launch.', items: ['Brand and offer foundations', 'Website and lead pathway', 'Practical systems and documentation', 'Written scope, milestones, and payment schedule'], href: '/book?service=business-builds', cta: 'Scope a build', featured: false },
   { number: '03', name: 'Ongoing Support', price: 'From $1,997', cadence: 'per month', summary: 'Keep improving and executing after the initial build.', items: ['Monthly priorities and capacity agreed in writing', 'Hands-on updates and implementation', 'Marketing and operations support', 'Clear monthly review and next-step plan'], href: '/book?service=growth', cta: 'Discuss support', featured: false },
 ];

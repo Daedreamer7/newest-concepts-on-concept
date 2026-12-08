@@ -19,13 +19,14 @@ export function PageHero({
   title,
   titleAccent,
   subtitle,
+  image = '/concepts-on-concepts-brand-hero-pace-fl.jpg',
   children,
 }: PageHeroProps) {
   return (
     <header className="relative flex flex-col items-start justify-center min-h-[70vh] pt-24 lg:pt-28">
       <div className="absolute inset-0 z-0">
         <Image
-          src="/concepts-on-concepts-brand-hero-pace-fl.jpg"
+          src={image}
           alt="Concepts On Concepts business building services in Florida"
           fill
           sizes="100vw"

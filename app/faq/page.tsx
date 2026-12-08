@@ -26,7 +26,7 @@ const faqSections = [
       { q: 'Are monthly support and software included in the setup fee?', a: 'Monthly support is optional and priced separately from initial setup. Software subscriptions and third-party costs are also separate and disclosed in your scope. Business Accelerator includes 30-day implementation support; Business OS includes 60-day implementation support.' },
       { q: 'Is AI development included in the business packages?', a: 'Dataset development, model training, fine-tuning, custom AI knowledge systems, and AI deployment are offered through Concepts AI Lab. These projects are custom-scoped and quoted separately.' },
       { q: 'How much does a full business build cost?', a: 'Every build is custom-quoted after your discovery call. Pricing depends on scope — brand only vs. full stack. We are transparent about costs before you commit.' },
-      { q: 'What does "Hire Me For The Day" include?', a: 'A flat daily rate gets you one full focused day of execution: admin, VA tasks, content batching, light cleaning, setup work, or research. Whatever moves the needle most.' },
+      { q: 'What does a focused workday include?', a: 'One full day of agreed execution: admin, VA tasks, content batching, light cleaning, setup work, or research. Whatever moves the needle most.' },
       { q: 'Do you offer payment plans?', a: 'Yes. We can structure milestone-based payments for larger builds so you are not paying everything upfront.' },
       { q: 'Can I start with just one service and add more later?', a: 'Absolutely. Many clients start with a brand kit or launch kit, then upgrade to full builds once revenue comes in.' },
     ],
@@ -109,7 +109,7 @@ export default function FaqPage() {
           <h2 className="headline-font text-3xl font-black text-[#f22f46] md:text-5xl">Still Have Questions?</h2>
           <p className="mt-4 text-lg text-[#1a1a1a]/70">The fastest answer is a free call. No pressure, no pitching — just real talk.</p>
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-            <Link href="/book" className="btn-lift ripple rounded-full bg-[#f22f46] px-8 py-4 font-bold text-white">Book Free Discovery Call</Link>
+            <Link href="/book" className="btn-lift ripple rounded-full bg-[#f22f46] px-8 py-4 font-bold text-white">Book a Consultation</Link>
             <Link href="/services" className="btn-lift rounded-full border-2 border-[#f22f46] px-8 py-4 font-bold text-[#f22f46] hover:bg-[#f22f46] hover:text-white">Browse Services</Link>
           </div>
         </div>

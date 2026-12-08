@@ -140,7 +140,7 @@ export default function BlogPage() {
               href="/book"
               className="btn-lift ripple rounded-full bg-[#f22f46] px-8 py-4 font-bold text-white"
             >
-              Book Free Discovery Call
+              Book a Consultation
             </Link>
             <Link
               href="/services"

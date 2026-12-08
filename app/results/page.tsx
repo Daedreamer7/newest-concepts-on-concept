@@ -18,6 +18,7 @@ export default function ResultsPage() {
         label="Proof"
         title="Real People. Real Wins. 2026 Energy."
         subtitle="Case studies, metrics, and project photos from real clients in Florida and beyond."
+        image="/red-desk.jpg"
       />
 
       {/* Metrics */}
@@ -59,19 +60,26 @@ export default function ResultsPage() {
           <h2 className="headline-font mb-12 text-center text-3xl font-black text-[#f22f46] md:text-5xl">Project Gallery</h2>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              { src: '/pace-fl-concepts-on-concepts-brand-build-01.jpeg', caption: 'Brand build sprint in Florida' },
-              { src: '/pace-fl-concepts-on-concepts-website-dashboard-01.jpg', caption: 'Website and dashboard deliverable' },
-              { src: '/pace-fl-concepts-on-concepts-commercial-cleaning-01.jpg', caption: 'Commercial cleaning in Florida' },
-              { src: '/pace-fl-concepts-on-concepts-content-production-01.jpeg', caption: 'Content production workflow' },
-              { src: '/pace-fl-concepts-on-concepts-virtual-assistant-workflow-01.jpeg', caption: 'VA workflow optimization' },
-              { src: '/pace-fl-concepts-on-concepts-office-cleaning-before-after-01.jpeg', caption: 'Office cleaning before/after' },
-              { src: '/pace-fl-concepts-on-concepts-business-launch-kit-01.jpg', caption: 'Launch kit assets' },
-              { src: '/pace-fl-concepts-on-concepts-marketing-system-01.jpg', caption: 'Marketing systems build' },
-              { src: '/pace-fl-concepts-on-concepts-local-service-growth-01.jpg', caption: 'Local growth milestone' },
+              { src: '/websie-1.png', caption: 'ModernSpace — custom cabinet website' },
+              { src: '/guru-ex.png', caption: 'Guru — product launch landing page' },
+              { src: '/hotel-ex.png', caption: 'TripyTrip — hospitality booking dashboard' },
+              { src: '/dashboard-ex.png', caption: 'Concepts client portal — proposals & deliverables' },
+              { src: '/delivery-ex.png', caption: 'Restaurant ordering & delivery interface' },
+              { src: '/shopping-cart-example.png', caption: 'Shopping cart & checkout experience' },
+              { src: '/proj-proposals.png', caption: 'Project proposals & client handoff' },
+              { src: '/marketing-mgmt-ex.png', caption: 'Marketing management dashboard' },
+              { src: '/marketing-mgmt(google.png', caption: 'Google Ads campaign management' },
+              { src: '/marketing-mgmt-(insta).png', caption: 'Instagram marketing management' },
+              { src: '/video-production-studio-with-green-screen.jpg', caption: 'Video production studio' },
+              { src: '/professional-office-cleaning-service-in-action.png', caption: 'Commercial office cleaning' },
+              { src: '/large-format-banner-printing.jpg', caption: 'Large-format printing' },
+              { src: '/Concepts+ Marketing agency.jpg', caption: 'Marketing agency brand work' },
             ].map((image) => (
-              <figure key={image.src} className="group overflow-hidden rounded-2xl border border-[#f22f46]/10 bg-white shadow-sm transition-all hover:shadow-lg">
-                <Image src={image.src} alt={image.caption} width={720} height={540} className="h-48 w-full object-cover transition-transform duration-300 group-hover:scale-105" style={{ width: 'auto', height: 'auto' }} />
-                <figcaption className="px-4 py-3 text-sm font-semibold text-[#1a1a1a]/70">{image.caption}</figcaption>
+              <figure key={image.src} className="group overflow-hidden rounded-2xl border border-[#f22f46]/10 bg-[#191817] shadow-sm transition-all hover:shadow-lg">
+                <div className="relative aspect-[2/1]">
+                  <Image src={image.src} alt={image.caption} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-contain transition-transform duration-300 group-hover:scale-[1.02]" />
+                </div>
+                <figcaption className="bg-white px-4 py-3 text-sm font-semibold text-[#1a1a1a]/70">{image.caption}</figcaption>
               </figure>
             ))}
           </div>
@@ -84,8 +92,8 @@ export default function ResultsPage() {
           <h2 className="headline-font text-3xl font-black text-white md:text-5xl">Want Results Like These?</h2>
           <p className="mt-4 text-lg text-white/60">Let&apos;s build yours. Free discovery call — zero pressure.</p>
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-            <Link href="/book" className="btn-lift ripple rounded-full bg-[#f22f46] px-8 py-4 font-bold text-white">Book Free Discovery Call</Link>
-            <Link href="/services/assistant-services" className="btn-lift rounded-full bg-[#d4af37] px-8 py-4 font-bold text-[#1a1a1a]">Hire Us For The Day</Link>
+            <Link href="/book" className="btn-lift ripple rounded-full bg-[#f22f46] px-8 py-4 font-bold text-white">Book a Consultation</Link>
+            <Link href="/services/assistant-services" className="btn-lift rounded-full bg-[#d4af37] px-8 py-4 font-bold text-[#1a1a1a]">Build with Us</Link>
           </div>
         </div>
       </section>

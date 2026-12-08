@@ -409,7 +409,7 @@ export default function TeamPage() {
             Schedule a free discovery call and see how we can help build your business.
           </p>
           <Link href="/book" className="btn-lift inline-flex items-center gap-2 px-8 py-4 rounded-full bg-white text-[#f22f46] font-bold hover:bg-white/90 transition">
-            Meet the Team
+            Book a Consultation
             <Target className="w-5 h-5" />
           </Link>
         </div>

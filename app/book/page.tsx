@@ -7,7 +7,7 @@ import { ArrowRight, CalendarDays, Check, Clock3, Mail } from 'lucide-react';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://conceptsonconcepts.net/book" },
-  title: 'Start a Project',
+  title: 'Start a Concept',
   description: 'Tell us what you are working on and request a discovery call. We confirm timing personally by email.',
 };
 

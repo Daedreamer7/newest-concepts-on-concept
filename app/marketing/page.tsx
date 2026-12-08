@@ -146,7 +146,7 @@ export default function MarketingPage() {
             <Link href="/about" className="hover:text-red-500 transition">About</Link>
           </div>
           <Link href="/signup" className="btn-lift px-6 py-2 rounded-full text-white ripple" style={{ backgroundColor: 'var(--red)' }}>
-            Book Call
+            Book a Consultation
           </Link>
         </nav>
       </header>
@@ -169,10 +169,10 @@ export default function MarketingPage() {
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
             <Link href="/signup" className="btn-lift px-8 py-4 rounded-full text-lg font-semibold text-white ripple" style={{ backgroundColor: 'var(--red)' }}>
-              Book Free Discovery Call
+              Book a Consultation
             </Link>
             <Link href="/services/assistant-services" className="btn-lift px-8 py-4 rounded-full text-lg font-semibold" style={{ color: 'var(--gold)', border: '2px solid var(--red)' }}>
-              Hire Me For The Day – Flat Rate
+              Build with Us
             </Link>
           </div>
           
@@ -240,7 +240,7 @@ export default function MarketingPage() {
               <h3 className="text-2xl font-bold mb-3 text-white">Full Build Mode</h3>
               <p className="text-white/70 mb-4">Complete business creation from idea to launch</p>
               <Link href="/signup" className="btn-lift w-full px-6 py-3 rounded-full text-white font-semibold ripple" style={{ backgroundColor: 'var(--red)' }}>
-                Book Free Discovery Call
+                Book a Consultation
               </Link>
             </div>
             
@@ -248,7 +248,7 @@ export default function MarketingPage() {
               <h3 className="text-2xl font-bold mb-3" style={{ color: 'var(--gold)' }}>Instant Mode</h3>
               <p className="text-white/70 mb-4">Get help today with flat-rate execution</p>
               <Link href="/services/assistant-services" className="btn-lift w-full px-6 py-3 rounded-full font-semibold gold-glow" style={{ backgroundColor: 'var(--gold)', color: 'var(--dark)' }}>
-                Hire Me For The Day
+                Build with Us
               </Link>
             </div>
           </div>

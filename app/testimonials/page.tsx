@@ -268,7 +268,7 @@ export default function TestimonialsPage() {
             Join dozens of business owners who turned their ideas into profitable realities.
           </p>
           <Link href="/book" className="btn-lift inline-flex items-center gap-2 px-8 py-4 rounded-full bg-white text-[#f22f46] font-bold hover:bg-white/90 transition">
-            Book Your Free Discovery Call
+            Book a Consultation
             <ArrowRight className="w-5 h-5" />
           </Link>
         </div>
